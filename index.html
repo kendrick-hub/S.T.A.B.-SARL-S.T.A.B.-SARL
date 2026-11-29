@@ -44,6 +44,7 @@
             inset: 0;
             z-index: 0;
             overflow: hidden;
+            background-color: #0f172a;
         }
 
         .hero-slide {
@@ -51,14 +52,52 @@
             inset: 0;
             background-size: cover;
             background-position: center;
+            background-repeat: no-repeat;
             opacity: 0;
             transition: opacity 1.8s cubic-bezier(0.4, 0, 0.2, 1), transform 8s ease-out;
-            transform: scale(1.08);
+            transform: scale(1.06);
         }
 
         .hero-slide.active {
             opacity: 1;
             transform: scale(1);
+        }
+
+        /* Sur téléphone : afficher les images d'arrière-plan dans leur entièreté sans rognage */
+        @media (max-width: 768px) {
+            .hero-slide {
+                background-size: contain !important;
+                background-position: top center !important;
+                transform: scale(1) !important;
+            }
+            .hero-slide.active {
+                transform: scale(1) !important;
+            }
+        }
+
+        /* Défilement de droite à gauche pour la barre d'information tout en haut */
+        @keyframes topBarScroll {
+            0% {
+                transform: translateX(0%);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .topbar-marquee-wrapper {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .topbar-marquee-track {
+            display: flex;
+            width: max-content;
+            animation: topBarScroll 26s linear infinite;
+        }
+
+        .topbar-marquee-track:hover {
+            animation-play-state: paused;
         }
 
         .dark-lux-bg {
@@ -229,16 +268,26 @@
 </head>
 <body class="flex flex-col min-h-screen overflow-x-hidden">
 
-    <div class="bg-slate-900 text-slate-300 text-[11px] py-2 px-4 border-b border-slate-800">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
-            <div class="flex flex-wrap justify-center md:justify-start items-center gap-3 sm:gap-4 text-center md:text-left">
-                <span><i class="fa-solid fa-location-dot text-amber-500 mr-1.5"></i> Bobo-Dioulasso, Secteur 19, Z.I. n°1</span>
-                <span><i class="fa-solid fa-clock text-amber-500 mr-1.5"></i> 8h à 17h</span>
-                <span class="hidden sm:inline"><i class="fa-solid fa-phone text-amber-500 mr-1.5"></i> +226 65 86 10 80 / +226 60 90 59 58</span>
-            </div>
-            <div class="flex items-center gap-3 font-cinzel tracking-wider text-[10px]">
-                <span class="text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/30 truncate max-w-[200px] sm:max-w-none">RCCM: BF BBD 2006 B 862</span>
-                <button onclick="navigateTo('contact')" class="hover:text-white transition underline shrink-0">Contact & Plan</button>
+    <!-- Barre d'informations supérieure défilante de droite à gauche -->
+    <div class="bg-slate-900 text-slate-300 text-[11px] py-2 border-b border-slate-800">
+        <div class="topbar-marquee-wrapper">
+            <div class="topbar-marquee-track items-center">
+                <!-- Bloc 1 -->
+                <div class="flex items-center gap-6 px-6 shrink-0">
+                    <span><i class="fa-solid fa-location-dot text-amber-500 mr-1.5"></i> Bobo-Dioulasso, Secteur 19, Z.I. n°1</span>
+                    <span><i class="fa-solid fa-clock text-amber-500 mr-1.5"></i> 8h à 17h</span>
+                    <span><i class="fa-solid fa-phone text-amber-500 mr-1.5"></i> +226 65 86 10 80 / +226 60 90 59 58</span>
+                    <span class="font-cinzel tracking-wider text-[10px] text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/30">RCCM: BF BBD 2006 B 862</span>
+                    <button onclick="navigateTo('contact')" class="font-cinzel tracking-wider text-[10px] hover:text-white transition underline shrink-0">Contact & Plan</button>
+                </div>
+                <!-- Bloc 2 (Duplication pour défilement infini fluide de droite à gauche) -->
+                <div class="flex items-center gap-6 px-6 shrink-0">
+                    <span><i class="fa-solid fa-location-dot text-amber-500 mr-1.5"></i> Bobo-Dioulasso, Secteur 19, Z.I. n°1</span>
+                    <span><i class="fa-solid fa-clock text-amber-500 mr-1.5"></i> 8h à 17h</span>
+                    <span><i class="fa-solid fa-phone text-amber-500 mr-1.5"></i> +226 65 86 10 80 / +226 60 90 59 58</span>
+                    <span class="font-cinzel tracking-wider text-[10px] text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/30">RCCM: BF BBD 2006 B 862</span>
+                    <button onclick="navigateTo('contact')" class="font-cinzel tracking-wider text-[10px] hover:text-white transition underline shrink-0">Contact & Plan</button>
+                </div>
             </div>
         </div>
     </div>
@@ -425,25 +474,26 @@
         <div id="page-accueil" class="page-content">
             <section class="relative pt-16 sm:pt-24 lg:pt-32 pb-10 border-b border-copper-500/20 overflow-hidden min-h-[85vh] flex flex-col justify-center">
                 
+                <!-- Images d'arrière-plan bien visibles avec dégradé léger pour garder le texte lisible -->
                 <div class="hero-slider-bg">
-                    <div class="hero-slide active" style="background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.92)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=2000');"></div>
-                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.92)), url('https://i.postimg.cc/Y9YCXBVL/image.png);"></div>
-                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.92)), url('https://i.postimg.cc/pLCGF9L8/image.png');"></div>
+                    <div class="hero-slide active" style="background-image: linear-gradient(rgba(15, 23, 42, 0.52), rgba(15, 23, 42, 0.72)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=2000');"></div>
+                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.52), rgba(15, 23, 42, 0.72)), url('https://i.postimg.cc/Y9YCXBVL/image.png');"></div>
+                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.52), rgba(15, 23, 42, 0.72)), url('https://i.postimg.cc/pLCGF9L8/image.png');"></div>
                 </div>
 
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-white">
                     <div class="max-w-3xl space-y-4 sm:space-y-6">
                         
-                        <button onclick="navigateTo('prix-newyork')" class="inline-flex items-center gap-3 px-4 sm:px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-md border border-amber-400/40 text-amber-300 text-[10px] sm:text-xs font-cinzel font-bold uppercase tracking-widest hover:bg-white/20 transition duration-300 shadow-xl gold-glow text-left">
+                        <button onclick="navigateTo('prix-newyork')" class="inline-flex items-center gap-3 px-4 sm:px-5 py-2.5 rounded-full bg-slate-900/60 backdrop-blur-md border border-amber-400/40 text-amber-300 text-[10px] sm:text-xs font-cinzel font-bold uppercase tracking-widest hover:bg-slate-900/80 transition duration-300 shadow-xl gold-glow text-left">
                             <i class="fa-solid fa-crown text-amber-400 text-sm shrink-0"></i> <span>International Quality Summit Award — New York USA</span> <i class="fa-solid fa-chevron-right ml-1 text-xs hidden sm:inline"></i>
                         </button>
                         
-                        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif leading-tight sm:leading-tight tracking-normal font-semibold">
+                        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif leading-tight sm:leading-tight tracking-normal font-semibold drop-shadow">
                             S.T.A.B. SARL <br>
                             <span class="copper-gradient-text italic">L'Excellence Agro-Alimentaire</span>
                         </h1>
                         
-                        <p class="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed font-light max-w-2xl">
+                        <p class="text-slate-100 text-sm sm:text-base lg:text-lg leading-relaxed font-light max-w-2xl drop-shadow-sm">
                             Fondée en 2006 à Bobo-Dioulasso, la <strong>Société de Transformation Agro-Alimentaire du Burkina</strong> fabrique les huiles de marque <strong>etalor</strong>, les aliments bétail et volaille <strong>bèguè balo</strong>, du tourteau de soja, les céréales maïs coproduits <strong>doulou kafa</strong> (farine, brisure et couscous) ainsi que le <strong>Beurre de Karité ETALOR</strong> (100% naturel & pur).
                         </p>
                         
@@ -451,23 +501,23 @@
                             <button onclick="navigateTo('produits')" class="px-7 sm:px-9 py-3.5 sm:py-4 rounded-2xl font-cinzel font-bold text-xs tracking-widest uppercase text-white copper-btn-bg hover:opacity-95 transition shadow-2xl copper-glow text-center">
                                 Boutique & Commander <i class="fa-solid fa-arrow-right-long ml-2"></i>
                             </button>
-                            <button onclick="navigateTo('espace-pro')" class="px-7 sm:px-9 py-3.5 sm:py-4 rounded-2xl font-cinzel font-bold text-xs tracking-widest uppercase text-white bg-white/10 backdrop-blur-md border border-white/30 hover:bg-white/20 transition text-center">
+                            <button onclick="navigateTo('espace-pro')" class="px-7 sm:px-9 py-3.5 sm:py-4 rounded-2xl font-cinzel font-bold text-xs tracking-widest uppercase text-white bg-slate-900/60 backdrop-blur-md border border-white/30 hover:bg-slate-900/80 transition text-center">
                                 Vente en Gros & Export B2B
                             </button>
                         </div>
 
-                        <div class="pt-8 sm:pt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 border-t border-white/15">
-                            <div class="highlight-item bg-white/5 backdrop-blur-sm p-4 rounded-2xl border border-white/10 hover:border-amber-400/40 transition">
+                        <div class="pt-8 sm:pt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 border-t border-white/20">
+                            <div class="highlight-item bg-slate-900/50 backdrop-blur-sm p-4 rounded-2xl border border-white/15 hover:border-amber-400/40 transition">
                                 <span class="text-xl sm:text-2xl font-cinzel font-bold text-amber-400 block animate-pulse-glow">3 GAMMES MAJEURES</span>
-                                <p class="text-xs text-slate-300 font-light mt-1">Huiles, tourteaux & céréales maïs</p>
+                                <p class="text-xs text-slate-200 font-light mt-1">Huiles, tourteaux & céréales maïs</p>
                             </div>
-                            <div class="highlight-item bg-white/5 backdrop-blur-sm p-4 rounded-2xl border border-white/10 hover:border-amber-400/40 transition">
+                            <div class="highlight-item bg-slate-900/50 backdrop-blur-sm p-4 rounded-2xl border border-white/15 hover:border-amber-400/40 transition">
                                 <span class="text-xl sm:text-2xl font-cinzel font-bold text-amber-400 block animate-pulse-glow">100% PURE QUALITÉ</span>
-                                <p class="text-xs text-slate-300 font-light mt-1">Karité ETALOR & Produits naturels</p>
+                                <p class="text-xs text-slate-200 font-light mt-1">Karité ETALOR & Produits naturels</p>
                             </div>
-                            <div class="highlight-item bg-white/5 backdrop-blur-sm p-4 rounded-2xl border border-white/10 hover:border-amber-400/40 transition">
+                            <div class="highlight-item bg-slate-900/50 backdrop-blur-sm p-4 rounded-2xl border border-white/15 hover:border-amber-400/40 transition">
                                 <span class="text-xl sm:text-2xl font-cinzel font-bold text-amber-400 block animate-pulse-glow">DEPUIS 2006</span>
-                                <p class="text-xs text-slate-300 font-light mt-1">Bobo Z.I. n°1, Secteur 19</p>
+                                <p class="text-xs text-slate-200 font-light mt-1">Bobo Z.I. n°1, Secteur 19</p>
                             </div>
                         </div>
 
@@ -475,7 +525,7 @@
                 </div>
 
                 <!-- Bandeau d'images défilantes de présentation des produits (Grand format, sans prix) -->
-                <div class="relative z-10 w-full mt-10 pt-6 border-t border-white/10 overflow-hidden">
+                <div class="relative z-10 w-full mt-10 pt-6 border-t border-white/15 overflow-hidden">
                     <div class="w-full overflow-hidden">
                         <div class="marquee-track flex gap-5 px-4">
                             <!-- Série 1 -->
@@ -540,24 +590,25 @@
                 </div>
             </section>
 
-            <section class="py-12 bg-slate-900 text-white border-b border-amber-500/20">
+            <!-- Section Statistiques avec compteurs animés et correction débordement mobile -->
+            <section id="stats-section" class="py-12 bg-slate-900 text-white border-b border-amber-500/20">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                        <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                            <span class="text-3xl sm:text-4xl font-cinzel font-bold text-amber-400 block">+20 Ans</span>
-                            <span class="text-xs text-slate-300 uppercase tracking-widest font-cinzel mt-1 block">D'Excellence Agro-Alimentaire</span>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 text-center">
+                        <div class="p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex flex-col justify-center">
+                            <span class="stat-counter text-2xl sm:text-4xl font-cinzel font-bold text-amber-400 block" data-target="20" data-prefix="+" data-suffix=" Ans">+20 Ans</span>
+                            <span class="text-[10px] sm:text-xs text-slate-300 uppercase tracking-wider sm:tracking-widest font-cinzel mt-1.5 block leading-snug break-words">D'Excellence Agro-Alimentaire</span>
                         </div>
-                        <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                            <span class="text-3xl sm:text-4xl font-cinzel font-bold text-amber-400 block">100%</span>
-                            <span class="text-xs text-slate-300 uppercase tracking-widest font-cinzel mt-1 block">Naturel & Origine Burkina</span>
+                        <div class="p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex flex-col justify-center">
+                            <span class="stat-counter text-2xl sm:text-4xl font-cinzel font-bold text-amber-400 block" data-target="100" data-prefix="" data-suffix="%">100%</span>
+                            <span class="text-[10px] sm:text-xs text-slate-300 uppercase tracking-wider sm:tracking-widest font-cinzel mt-1.5 block leading-snug break-words">Naturel & Origine Burkina</span>
                         </div>
-                        <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                            <span class="text-3xl sm:text-4xl font-cinzel font-bold text-amber-400 block">3 Prix</span>
-                            <span class="text-xs text-slate-300 uppercase tracking-widest font-cinzel mt-1 block">Internationaux & Nationaux</span>
+                        <div class="p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex flex-col justify-center">
+                            <span class="stat-counter text-2xl sm:text-4xl font-cinzel font-bold text-amber-400 block" data-target="3" data-prefix="" data-suffix=" Prix">3 Prix</span>
+                            <span class="text-[10px] sm:text-xs text-slate-300 uppercase tracking-wider sm:tracking-widest font-cinzel mt-1.5 block leading-snug break-words">Internationaux & Nationaux</span>
                         </div>
-                        <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                            <span class="text-3xl sm:text-4xl font-cinzel font-bold text-amber-400 block">B2B & B2C</span>
-                            <span class="text-xs text-slate-300 uppercase tracking-widest font-cinzel mt-1 block">Vente au Détail & Gros 25kg</span>
+                        <div class="p-4 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex flex-col justify-center">
+                            <span class="text-2xl sm:text-4xl font-cinzel font-bold text-amber-400 block">B2B & B2C</span>
+                            <span class="text-[10px] sm:text-xs text-slate-300 uppercase tracking-wider sm:tracking-widest font-cinzel mt-1.5 block leading-snug break-words">Vente au Détail & Gros 25kg</span>
                         </div>
                     </div>
                 </div>
@@ -1194,8 +1245,6 @@
                         </div>
                     </div>
 
-                    
-
                 </div>
             </section>
         </div>
@@ -1757,6 +1806,7 @@
                             </div>
                         </div>
                     </div>
+                </div>
             </section>
         </div>
 
@@ -1893,6 +1943,53 @@
             }, 5000);
         }
 
+        /* Animation des compteurs numériques (de 0 jusqu'à leurs valeurs initiales) */
+        let countersAnimated = false;
+        function animateStatCounters() {
+            const counters = document.querySelectorAll('.stat-counter');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'), 10);
+                const prefix = counter.getAttribute('data-prefix') || '';
+                const suffix = counter.getAttribute('data-suffix') || '';
+                const duration = 1800; // 1.8 secondes
+                const startTime = performance.now();
+
+                function updateCounter(currentTime) {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    // Courbe ease-out pour un ralentissement élégant à l'arrivée
+                    const easeOut = 1 - Math.pow(1 - progress, 3);
+                    const currentVal = Math.round(easeOut * target);
+
+                    counter.textContent = `${prefix}${currentVal}${suffix}`;
+
+                    if (progress < 1) {
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = `${prefix}${target}${suffix}`;
+                    }
+                }
+
+                requestAnimationFrame(updateCounter);
+            });
+        }
+
+        function initStatsObserver() {
+            const statsSection = document.getElementById('stats-section');
+            if (!statsSection) return;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !countersAnimated) {
+                        countersAnimated = true;
+                        animateStatCounters();
+                    }
+                });
+            }, { threshold: 0.25 });
+
+            observer.observe(statsSection);
+        }
+
         let currentFactorySlide = 0;
         let factoryInterval;
 
@@ -1952,6 +2049,11 @@
                     targetPage.classList.add('active-page');
                     window.scrollTo({ top: 0, behavior: 'smooth' });
 
+                    if (pageId === 'accueil') {
+                        countersAnimated = false;
+                        initStatsObserver();
+                    }
+
                     if (pageId === 'engagements') {
                         goToFactorySlide(0);
                         initFactoryCarousel();
@@ -1973,6 +2075,7 @@
         document.addEventListener('DOMContentLoaded', () => {
             navigateTo('accueil');
             initHeroSlideshow();
+            initStatsObserver();
         });
 
         function toggleMobileMenu() {

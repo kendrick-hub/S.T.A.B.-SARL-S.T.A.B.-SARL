@@ -72,11 +72,23 @@
             transform: scale(1);
         }
 
+        /* Sur téléphone : affichage complet des images sans recadrage */
         @media (max-width: 768px) {
+            .hero-slider-bg {
+                position: relative;
+                inset: auto;
+                width: 100%;
+                aspect-ratio: 16 / 9;
+                background-color: #0f172a;
+            }
             .hero-slide {
-                background-size: cover !important;
-                background-position: center !important;
+                background-size: contain !important;
+                background-position: center center !important;
+                background-repeat: no-repeat !important;
                 transform: scale(1) !important;
+            }
+            .hero-section-mobile {
+                background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
             }
         }
 
@@ -343,24 +355,26 @@
         ========================================================== -->
         <div id="page-accueil" class="page-content">
             <!-- Section Héro Institutionnelle -->
-            <section class="relative pt-2 sm:pt-20 lg:pt-24 pb-10 sm:pb-12 border-b border-amber-500/20 overflow-hidden min-h-[82vh] sm:min-h-[85vh] flex flex-col justify-start sm:justify-center">
+            <section class="hero-section-mobile relative pt-0 md:pt-20 lg:pt-24 pb-10 sm:pb-12 border-b border-amber-500/20 overflow-hidden md:min-h-[85vh] flex flex-col justify-start md:justify-center">
                 
+                <!-- Carrousel d'images en-tête (1ère place : panneau STAB SARL, visibilité entière sur mobile) -->
                 <div id="hero-parallax-layer" class="hero-slider-bg scroll-parallax-bg">
-                    <div class="hero-slide active" style="background-image: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.72)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=2000');"></div>
-                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.72)), url('https://i.postimg.cc/Y9YCXBVL/image.png');"></div>
-                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.72)), url('https://i.postimg.cc/pLCGF9L8/image.png');"></div>
+                    <div class="hero-slide active" style="background-image: linear-gradient(rgba(15, 23, 42, 0.25), rgba(15, 23, 42, 0.55)), url('WhatsApp Image 2026-11-29 at 7.26.40 PM.jpeg');"></div>
+                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.65)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=2000');"></div>
+                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.65)), url('https://i.postimg.cc/Y9YCXBVL/image.png');"></div>
+                    <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.65)), url('https://i.postimg.cc/pLCGF9L8/image.png');"></div>
                 </div>
 
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-white">
-                    <div id="hero-content-layer" class="max-w-3xl space-y-2.5 sm:space-y-5 scroll-float">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-white pt-5 md:pt-0">
+                    <div id="hero-content-layer" class="max-w-3xl space-y-3 sm:space-y-5 scroll-float">
                         
-                        <button onclick="navigateTo('autres')" class="inline-flex items-center gap-1.5 sm:gap-3 px-2.5 sm:px-5 py-1 sm:py-2.5 rounded-full bg-slate-900/70 backdrop-blur-md border border-amber-400/40 text-amber-300 text-[7.5px] sm:text-xs font-cinzel font-bold uppercase tracking-wider sm:tracking-widest hover:bg-slate-900/85 transition duration-300 shadow-xl gold-glow text-left max-w-[92%] sm:max-w-none leading-tight -mt-1 sm:mt-0">
-                            <i class="fa-solid fa-crown text-amber-400 text-[9px] sm:text-sm shrink-0"></i> 
+                        <button onclick="navigateTo('autres')" class="inline-flex items-center gap-1.5 sm:gap-3 px-2.5 sm:px-5 py-1.5 sm:py-2.5 rounded-full bg-slate-900/75 backdrop-blur-md border border-amber-400/40 text-amber-300 text-[8.5px] sm:text-xs font-cinzel font-bold uppercase tracking-wider sm:tracking-widest hover:bg-slate-900/85 transition duration-300 shadow-xl gold-glow text-left max-w-full sm:max-w-none leading-tight">
+                            <i class="fa-solid fa-crown text-amber-400 text-[10px] sm:text-sm shrink-0"></i> 
                             <span>International Quality Summit Award — New York & PEEB-AWARDS 2025</span> 
                             <i class="fa-solid fa-chevron-right ml-1 text-xs hidden sm:inline"></i>
                         </button>
                         
-                        <h1 class="text-2xl sm:text-5xl lg:text-6xl font-serif leading-tight font-semibold drop-shadow pt-2 sm:pt-0">
+                        <h1 class="text-2xl sm:text-5xl lg:text-6xl font-serif leading-tight font-semibold drop-shadow pt-1 sm:pt-0">
                             S.T.A.B. SARL <br>
                             <span class="copper-gradient-text italic">Industrie Agro-Alimentaire du Burkina</span>
                         </h1>
@@ -370,25 +384,25 @@
                         </p>
                         
                         <div class="flex flex-col sm:flex-row gap-2.5 sm:gap-4 pt-1 sm:pt-2">
-                            <button onclick="navigateTo('autres')" class="px-5 sm:px-9 py-2.5 sm:py-4 rounded-2xl font-cinzel font-bold text-[11px] sm:text-xs tracking-widest uppercase text-white copper-btn-bg hover:opacity-95 transition shadow-2xl copper-glow text-center">
+                            <button onclick="navigateTo('autres')" class="px-5 sm:px-9 py-3 sm:py-4 rounded-2xl font-cinzel font-bold text-[11px] sm:text-xs tracking-widest uppercase text-white copper-btn-bg hover:opacity-95 transition shadow-2xl copper-glow text-center">
                                 Découvrir Nos Pôles d'Activités <i class="fa-solid fa-arrow-right-long ml-2"></i>
                             </button>
-                            <button onclick="navigateTo('contact')" class="px-5 sm:px-9 py-2.5 sm:py-4 rounded-2xl font-cinzel font-bold text-[11px] sm:text-xs tracking-widest uppercase text-white bg-slate-900/65 backdrop-blur-md border border-white/30 hover:bg-slate-900/85 transition text-center">
+                            <button onclick="navigateTo('contact')" class="px-5 sm:px-9 py-3 sm:py-4 rounded-2xl font-cinzel font-bold text-[11px] sm:text-xs tracking-widest uppercase text-white bg-slate-900/70 backdrop-blur-md border border-white/30 hover:bg-slate-900/85 transition text-center">
                                 Contacter la Direction
                             </button>
                         </div>
 
                         <!-- Chiffres Clés & Piliers -->
-                        <div class="pt-4 sm:pt-8 grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-6 border-t border-white/20 mt-14 sm:mt-0">
-                            <div class="highlight-item bg-slate-900/55 backdrop-blur-sm p-3 sm:p-4 rounded-2xl border border-white/15">
+                        <div class="pt-4 sm:pt-8 grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-6 border-t border-white/20 mt-4 sm:mt-0">
+                            <div class="highlight-item bg-slate-900/65 backdrop-blur-sm p-3 sm:p-4 rounded-2xl border border-white/15">
                                 <span class="text-sm sm:text-xl font-cinzel font-bold text-amber-400 block">4 PÔLES INDUSTRIELS</span>
                                 <p class="text-[11px] sm:text-xs text-slate-200 font-light mt-0.5 sm:mt-1">Huilerie, Karité, Céréales & Nutrition Animale</p>
                             </div>
-                            <div class="highlight-item bg-slate-900/55 backdrop-blur-sm p-3 sm:p-4 rounded-2xl border border-white/15">
+                            <div class="highlight-item bg-slate-900/65 backdrop-blur-sm p-3 sm:p-4 rounded-2xl border border-white/15">
                                 <span class="text-sm sm:text-xl font-cinzel font-bold text-amber-400 block">100% ORIGINE BURKINA</span>
                                 <p class="text-[11px] sm:text-xs text-slate-200 font-light mt-0.5 sm:mt-1">Valorisation des filières agricoles locales</p>
                             </div>
-                            <div class="highlight-item bg-slate-900/55 backdrop-blur-sm p-3 sm:p-4 rounded-2xl border border-white/15">
+                            <div class="highlight-item bg-slate-900/65 backdrop-blur-sm p-3 sm:p-4 rounded-2xl border border-white/15">
                                 <span class="text-sm sm:text-xl font-cinzel font-bold text-amber-400 block">FONDÉE EN 2006</span>
                                 <p class="text-[11px] sm:text-xs text-slate-200 font-light mt-0.5 sm:mt-1">Zone Industrielle n°1, Bobo-Dioulasso</p>
                             </div>
@@ -1378,7 +1392,11 @@
             }
 
             sliderStates[sliderId] = (sliderStates[sliderId] + direction + totalSlides) % totalSlides;
-            slider.style.transform = `translateX(-${sliderStates[sliderId] * 100}%)`;
+            slider.style.transform = `translateX(-${scrollToOffset(sliderStates[sliderId])}%)`;
+        }
+
+        function scrollToOffset(index) {
+            return index * 100;
         }
 
         /* Diaporama de l'arrière-plan Héro */
@@ -1461,14 +1479,20 @@
                 if (!ticking) {
                     window.requestAnimationFrame(() => {
                         const scrollY = window.scrollY;
+                        const isMobile = window.innerWidth <= 768;
                         const heroBg = document.getElementById('hero-parallax-layer');
                         const heroContent = document.getElementById('hero-content-layer');
 
-                        if (heroBg && scrollY < 900) {
+                        if (heroBg && !isMobile && scrollY < 900) {
                             heroBg.style.transform = `translate3d(0, ${scrollY * 0.28}px, 0)`;
+                        } else if (heroBg && isMobile) {
+                            heroBg.style.transform = 'none';
                         }
-                        if (heroContent && scrollY < 900) {
+
+                        if (heroContent && !isMobile && scrollY < 900) {
                             heroContent.style.transform = `translate3d(0, ${scrollY * -0.08}px, 0)`;
+                        } else if (heroContent && isMobile) {
+                            heroContent.style.transform = 'none';
                         }
 
                         const cards = document.querySelectorAll('.fluid-card');

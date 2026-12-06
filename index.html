@@ -254,17 +254,30 @@
             animation-play-state: paused;
         }
 
-        /* Carrousels internes des fiches gammes */
+        /* Carrousels internes des fiches gammes (Correction d'alignement et de cadrage) */
         .domain-card-slider {
             display: flex;
-            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+            width: 100%;
             height: 100%;
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
             will-change: transform;
         }
         .domain-card-slide {
+            width: 100%;
             min-width: 100%;
+            max-width: 100%;
             height: 100%;
-            flex-shrink: 0;
+            flex: 0 0 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+        .domain-card-slide img {
+            width: 100%;
+            height: 100%;
+            display: block;
         }
     </style>
 </head>
@@ -357,7 +370,7 @@
             <!-- Section Héro Institutionnelle -->
             <section class="hero-section-mobile relative pt-0 md:pt-20 lg:pt-24 pb-10 sm:pb-12 border-b border-amber-500/20 overflow-hidden md:min-h-[85vh] flex flex-col justify-start md:justify-center">
                 
-                <!-- Carrousel d'images en-tête (1ère place : panneau STAB SARL, 2e photo supprimée) -->
+                <!-- Carrousel d'images en-tête (1ère place : panneau STAB SARL) -->
                 <div id="hero-parallax-layer" class="hero-slider-bg scroll-parallax-bg">
                     <div class="hero-slide active" style="background-image: linear-gradient(rgba(15, 23, 42, 0.25), rgba(15, 23, 42, 0.55)), url('https://i.postimg.cc/VL2sP8n2/Whats-App-Image-2026-11-29-at-7-26-40-PM.jpg');"></div>
                     <div class="hero-slide" style="background-image: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.65)), url('https://i.postimg.cc/pLCGF9L8/image.png');"></div>
@@ -413,42 +426,42 @@
                 <div class="relative z-10 w-full mt-10 pt-6 border-t border-white/15 overflow-hidden">
                     <div class="w-full overflow-hidden">
                         <div class="marquee-track flex gap-5 px-4">
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/VNtDJyjp/image.png" alt="Beurre de Karité ETALOR" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/VNtDJyjp/image.png" alt="Beurre de Karité ETALOR" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/7Yx7F5mC/image.png" alt="Farine de Maïs doulou kafa" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/7Yx7F5mC/image.png" alt="Farine de Maïs doulou kafa" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/t43KYmF8/image.png" alt="Conditionnement Beurre de Karité ETALOR" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/t43KYmF8/image.png" alt="Conditionnement Beurre de Karité ETALOR" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/nhVwdVyZ/image.png" alt="Couscous de Maïs doulou kafa" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/nhVwdVyZ/image.png" alt="Couscous de Maïs doulou kafa" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/KYBqjKLj/image.png" alt="Brisure de Maïs doulou kafa" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/KYBqjKLj/image.png" alt="Brisure de Maïs doulou kafa" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/wBMLMMry/image.png" alt="Karité Pur ETALOR" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/wBMLMMry/image.png" alt="Karité Pur ETALOR" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/XNdH41dn/image.png" alt="Présentation Karité ETALOR" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/XNdH41dn/image.png" alt="Présentation Karité ETALOR" class="w-full h-full object-contain">
                             </div>
                             <!-- Duplication pour continuité visuelle -->
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/DZKfVZWw/Whats-App-Image-2026-10-28-at-6-59-18-PM.jpg" alt="Beurre de Karité ETALOR" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/DZKfVZWw/Whats-App-Image-2026-10-28-at-6-59-18-PM.jpg" alt="Beurre de Karité ETALOR" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/vB3chQ46/Doumou-Kafa-Maize-Flour-Bag-(1).png" alt="Farine de Maïs doulou kafa" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/vB3chQ46/Doumou-Kafa-Maize-Flour-Bag-(1).png" alt="Farine de Maïs doulou kafa" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/RFXNdMWK/Beurre-de-karite-emballe-dans-un-carton.png" alt="Conditionnement Beurre de Karité ETALOR" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/RFXNdMWK/Beurre-de-karite-emballe-dans-un-carton.png" alt="Conditionnement Beurre de Karité ETALOR" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/85tj417v/Doumou-Kafa-Yellow-Corn-Couscous-(1).png" alt="Couscous de Maïs doulou kafa" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/85tj417v/Doumou-Kafa-Yellow-Corn-Couscous-(1).png" alt="Couscous de Maïs doulou kafa" class="w-full h-full object-contain">
                             </div>
-                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0">
-                                <img src="https://i.postimg.cc/50n6gxXv/Do-umou-Kafa-Corn-Grits-Package.png" alt="Brisure de Maïs doulou kafa" class="w-full h-full object-cover">
+                            <div class="w-64 sm:w-80 h-44 sm:h-52 rounded-2xl overflow-hidden border border-white/20 shadow-xl shrink-0 bg-white">
+                                <img src="https://i.postimg.cc/50n6gxXv/Do-umou-Kafa-Corn-Grits-Package.png" alt="Brisure de Maïs doulou kafa" class="w-full h-full object-contain">
                             </div>
                         </div>
                     </div>
@@ -844,13 +857,17 @@
                         <!-- Pôle 1 : Huiles etalor -->
                         <div class="domain-card huiles rounded-3xl bg-white border border-slate-200 shadow-md overflow-hidden hover:border-amber-400 hover:shadow-xl transition duration-300 flex flex-col justify-between fluid-card">
                             <div class="p-6">
-                                <div class="w-full h-56 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-100">
+                                <div class="w-full h-60 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-50">
                                     <div id="slider-huiles" class="domain-card-slider">
-                                        <div class="domain-card-slide"><img src="https://i.postimg.cc/hjm0fR2F/image.png" class="w-full h-full object-cover" alt="Production d'huiles etalor"></div>
-                                        <div class="domain-card-slide"><img src="https://i.postimg.cc/kgjsHc2S/image.png" class="w-full h-full object-cover" alt="Usine de raffinage STAB"></div>
+                                        <div class="domain-card-slide">
+                                            <img src="https://i.postimg.cc/hjm0fR2F/image.png" class="w-full h-full object-cover object-center" alt="Production d'huiles etalor">
+                                        </div>
+                                        <div class="domain-card-slide">
+                                            <img src="https://i.postimg.cc/kgjsHc2S/image.png" class="w-full h-full object-cover object-center" alt="Usine de raffinage STAB">
+                                        </div>
                                     </div>
-                                    <button onclick="moveDomainSlide('slider-huiles', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-900 text-white w-7 h-7 rounded-full flex items-center justify-center text-xs transition z-10"><i class="fa-solid fa-chevron-left"></i></button>
-                                    <button onclick="moveDomainSlide('slider-huiles', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-900 text-white w-7 h-7 rounded-full flex items-center justify-center text-xs transition z-10"><i class="fa-solid fa-chevron-right"></i></button>
+                                    <button onclick="moveDomainSlide('slider-huiles', -1)" aria-label="Image précédente" class="absolute left-2.5 top-1/2 -translate-y-1/2 bg-slate-900/75 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10 shadow"><i class="fa-solid fa-chevron-left"></i></button>
+                                    <button onclick="moveDomainSlide('slider-huiles', 1)" aria-label="Image suivante" class="absolute right-2.5 top-1/2 -translate-y-1/2 bg-slate-900/75 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10 shadow"><i class="fa-solid fa-chevron-right"></i></button>
                                 </div>
 
                                 <span class="text-[10px] font-cinzel font-bold tracking-widest text-amber-700 uppercase">Pôle Oléagineux</span>
@@ -868,14 +885,20 @@
                         <!-- Pôle 2 : Beurre de Karité ETALOR -->
                         <div class="domain-card karite rounded-3xl bg-white border border-slate-200 shadow-md overflow-hidden hover:border-amber-400 hover:shadow-xl transition duration-300 flex flex-col justify-between fluid-card">
                             <div class="p-6">
-                                <div class="w-full h-56 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-100">
+                                <div class="w-full h-60 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-50">
                                     <div id="slider-karite" class="domain-card-slider">
-                                        <div class="domain-card-slide"><img src="https://i.postimg.cc/DZKfVZWw/Whats-App-Image-2026-10-28-at-6-59-18-PM.jpg" class="w-full h-full object-cover" alt="Beurre de Karité ETALOR"></div>
-                                        <div class="domain-card-slide"><img src="https://i.postimg.cc/RFXNdMWK/Beurre-de-karite-emballe-dans-un-carton.png" class="w-full h-full object-cover" alt="Conditionnement industriel karité"></div>
-                                        <div class="domain-card-slide"><img src="https://i.postimg.cc/RZnqrCFb/image.png" alt="Beurre de karité pur"></div>
+                                        <div class="domain-card-slide bg-white p-2">
+                                            <img src="https://i.postimg.cc/DZKfVZWw/Whats-App-Image-2026-10-28-at-6-59-18-PM.jpg" class="w-full h-full object-contain" alt="Beurre de Karité ETALOR">
+                                        </div>
+                                        <div class="domain-card-slide bg-white p-2">
+                                            <img src="https://i.postimg.cc/RFXNdMWK/Beurre-de-karite-emballe-dans-un-carton.png" class="w-full h-full object-contain" alt="Conditionnement industriel karité">
+                                        </div>
+                                        <div class="domain-card-slide bg-white p-2">
+                                            <img src="https://i.postimg.cc/RZnqrCFb/image.png" class="w-full h-full object-contain" alt="Beurre de karité pur">
+                                        </div>
                                     </div>
-                                    <button onclick="moveDomainSlide('slider-karite', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-900 text-white w-7 h-7 rounded-full flex items-center justify-center text-xs transition z-10"><i class="fa-solid fa-chevron-left"></i></button>
-                                    <button onclick="moveDomainSlide('slider-karite', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-900/60 hover:bg-slate-900 text-white w-7 h-7 rounded-full flex items-center justify-center text-xs transition z-10"><i class="fa-solid fa-chevron-right"></i></button>
+                                    <button onclick="moveDomainSlide('slider-karite', -1)" aria-label="Image précédente" class="absolute left-2.5 top-1/2 -translate-y-1/2 bg-slate-900/75 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10 shadow"><i class="fa-solid fa-chevron-left"></i></button>
+                                    <button onclick="moveDomainSlide('slider-karite', 1)" aria-label="Image suivante" class="absolute right-2.5 top-1/2 -translate-y-1/2 bg-slate-900/75 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10 shadow"><i class="fa-solid fa-chevron-right"></i></button>
                                 </div>
 
                                 <span class="text-[10px] font-cinzel font-bold tracking-widest text-amber-700 uppercase">Pôle Karité & Cosmétique Naturelle</span>
@@ -893,23 +916,23 @@
                         <!-- Pôle 3 : Céréales Maïs doulou kafa -->
                         <div class="domain-card cereales rounded-3xl bg-white border border-slate-200 shadow-md overflow-hidden hover:border-amber-400 hover:shadow-xl transition duration-300 flex flex-col justify-between fluid-card">
                             <div class="p-6">
-                                <div class="w-full h-56 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-100">
+                                <div class="w-full h-60 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-50">
                                     <div id="slider-doulou-kafa" class="domain-card-slider">
-                                        <div class="domain-card-slide relative">
-                                            <img src="https://i.postimg.cc/Gt1HKWrP/image.png" class="w-full h-full object-cover" alt="Farine de maïs doulou kafa">
-                                            <span class="absolute bottom-2 left-2 bg-slate-900/80 text-white text-[9px] px-2 py-0.5 rounded font-cinzel">Farine de Maïs</span>
+                                        <div class="domain-card-slide bg-white p-2">
+                                            <img src="https://i.postimg.cc/Gt1HKWrP/image.png" class="w-full h-full object-contain" alt="Farine de maïs doulou kafa">
+                                            <span class="absolute bottom-2 left-2 bg-slate-900/85 text-white text-[9px] px-2.5 py-0.5 rounded font-cinzel">Farine de Maïs</span>
                                         </div>
-                                        <div class="domain-card-slide relative">
-                                            <img src="https://i.postimg.cc/52Z18wfp/image.png" class="w-full h-full object-cover" alt="Brisure de maïs doulou kafa">
-                                            <span class="absolute bottom-2 left-2 bg-slate-900/80 text-white text-[9px] px-2 py-0.5 rounded font-cinzel">Brisure de Maïs</span>
+                                        <div class="domain-card-slide bg-white p-2">
+                                            <img src="https://i.postimg.cc/52Z18wfp/image.png" class="w-full h-full object-contain" alt="Brisure de maïs doulou kafa">
+                                            <span class="absolute bottom-2 left-2 bg-slate-900/85 text-white text-[9px] px-2.5 py-0.5 rounded font-cinzel">Brisure de Maïs</span>
                                         </div>
-                                        <div class="domain-card-slide relative">
-                                            <img src="https://i.postimg.cc/52Z18wfp/image.png" class="w-full h-full object-cover" alt="Couscous de maïs doulou kafa">
-                                            <span class="absolute bottom-2 left-2 bg-slate-900/80 text-white text-[9px] px-2 py-0.5 rounded font-cinzel">Couscous de Maïs</span>
+                                        <div class="domain-card-slide bg-white p-2">
+                                            <img src="https://i.postimg.cc/85tj417v/Doumou-Kafa-Yellow-Corn-Couscous-(1).png" class="w-full h-full object-contain" alt="Couscous de maïs doulou kafa">
+                                            <span class="absolute bottom-2 left-2 bg-slate-900/85 text-white text-[9px] px-2.5 py-0.5 rounded font-cinzel">Couscous de Maïs</span>
                                         </div>
                                     </div>
-                                    <button onclick="moveDomainSlide('slider-doulou-kafa', -1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-slate-900/70 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10"><i class="fa-solid fa-chevron-left"></i></button>
-                                    <button onclick="moveDomainSlide('slider-doulou-kafa', 1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-slate-900/70 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10"><i class="fa-solid fa-chevron-right"></i></button>
+                                    <button onclick="moveDomainSlide('slider-doulou-kafa', -1)" aria-label="Image précédente" class="absolute left-2.5 top-1/2 -translate-y-1/2 bg-slate-900/75 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10 shadow"><i class="fa-solid fa-chevron-left"></i></button>
+                                    <button onclick="moveDomainSlide('slider-doulou-kafa', 1)" aria-label="Image suivante" class="absolute right-2.5 top-1/2 -translate-y-1/2 bg-slate-900/75 hover:bg-slate-900 text-white w-8 h-8 rounded-full flex items-center justify-center text-xs transition z-10 shadow"><i class="fa-solid fa-chevron-right"></i></button>
                                 </div>
 
                                 <span class="text-[10px] font-cinzel font-bold tracking-widest text-amber-700 uppercase">Pôle Meunerie & Céréales</span>
@@ -927,8 +950,8 @@
                         <!-- Pôle 4 : Aliments Bétail & Volaille bèguè balo & Soja -->
                         <div class="domain-card tourteaux rounded-3xl bg-white border border-slate-200 shadow-md overflow-hidden hover:border-amber-400 hover:shadow-xl transition duration-300 flex flex-col justify-between fluid-card">
                             <div class="p-6">
-                                <div class="w-full h-56 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-100">
-                                    <img src="https://i.postimg.cc/pTSmjm1N/Whats-App-Image-2026-12-06-at-12-00-25-AM.jpg" class="w-full h-full object-cover" alt="Filière élevage et nutrition animale">
+                                <div class="w-full h-60 rounded-2xl overflow-hidden relative mb-6 border border-slate-100 shadow-inner bg-slate-50">
+                                    <img src="https://i.postimg.cc/pTSmjm1N/Whats-App-Image-2026-12-06-at-12-00-25-AM.jpg" class="w-full h-full object-cover object-center" alt="Filière élevage et nutrition animale">
                                 </div>
 
                                 <span class="text-[10px] font-cinzel font-bold tracking-widest text-emerald-700 uppercase">Pôle Nutrition Animale</span>
@@ -1390,11 +1413,7 @@
             }
 
             sliderStates[sliderId] = (sliderStates[sliderId] + direction + totalSlides) % totalSlides;
-            slider.style.transform = `translateX(-${scrollToOffset(sliderStates[sliderId])}%)`;
-        }
-
-        function scrollToOffset(index) {
-            return index * 100;
+            slider.style.transform = `translate3d(-${sliderStates[sliderId] * 100}%, 0, 0)`;
         }
 
         /* Diaporama de l'arrière-plan Héro */

@@ -233,6 +233,23 @@
             width: 85%;
         }
 
+        /* Indication active sur le menu mobile */
+        .mobile-nav-item.active-mobile-link {
+            background-color: #fffbeb;
+            border-left: 4px solid #d97706;
+            padding-left: 0.75rem;
+            padding-right: 0.75rem;
+            border-radius: 0.75rem;
+            color: #b45309 !important;
+            font-weight: 800;
+        }
+        .mobile-nav-item .mobile-active-pill {
+            display: none;
+        }
+        .mobile-nav-item.active-mobile-link .mobile-active-pill {
+            display: inline-flex;
+        }
+
         /* Notification Toast Accessible */
         #toast {
             display: none;
@@ -388,8 +405,12 @@
                     <button type="button" onclick="navigateTo('contact')" class="nav-link nav-contact transition py-2 px-4 rounded-xl copper-btn-bg text-white shadow-sm hover:opacity-95">Contact, Siège et Coordonnées</button>
                 </nav>
 
-                <!-- Bouton Menu Mobile -->
-                <div class="flex items-center xl:hidden shrink-0">
+                <!-- Indicateur de page active + Bouton Menu Mobile -->
+                <div class="flex items-center gap-2 xl:hidden shrink-0">
+                    <button type="button" onclick="toggleMobileMenu()" aria-label="Page actuelle : Accueil. Ouvrir le menu" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-amber-50 border border-amber-200/90 text-amber-800 font-cinzel font-bold text-[10px] uppercase tracking-wider shadow-2xs">
+                        <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+                        <span id="mobile-current-page-label">Accueil</span>
+                    </button>
                     <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu de navigation" class="p-2.5 sm:p-3 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 hover:bg-slate-200 transition">
                         <i class="fa-solid fa-bars-staggered text-lg" aria-hidden="true"></i>
                     </button>
@@ -398,13 +419,31 @@
         </div>
 
         <!-- Menu Mobile Déroulant -->
-        <nav id="mobile-menu" aria-label="Navigation mobile" class="hidden xl:hidden border-t border-slate-200 bg-white/95 backdrop-blur-2xl px-6 py-6 space-y-3 font-cinzel font-semibold text-xs uppercase tracking-widest text-slate-800 shadow-xl">
-            <button type="button" onclick="navigateTo('accueil'); toggleMobileMenu(false);" class="block w-full text-left py-2.5 border-b border-slate-100">Accueil</button>
-            <button type="button" onclick="navigateTo('actualites'); toggleMobileMenu(false);" class="block w-full text-left py-2.5 border-b border-slate-100 font-bold text-amber-700">Actualités</button>
-            <button type="button" onclick="navigateTo('lieu-utile'); toggleMobileMenu(false);" class="block w-full text-left py-2.5 border-b border-slate-100 font-bold text-amber-700">Lieu Utile</button>
-            <button type="button" onclick="navigateTo('autres'); toggleMobileMenu(false);" class="block w-full text-left py-2.5 border-b border-slate-100">Autres</button>
-            <button type="button" onclick="navigateTo('forum'); toggleMobileMenu(false);" class="block w-full text-left py-2.5 border-b border-slate-100 text-emerald-700">Forum</button>
-            <button type="button" onclick="navigateTo('contact'); toggleMobileMenu(false);" class="block w-full text-left py-2.5 font-bold text-slate-900">Contact, Siège et Coordonnées</button>
+        <nav id="mobile-menu" aria-label="Navigation mobile" class="hidden xl:hidden border-t border-slate-200 bg-white/95 backdrop-blur-2xl px-6 py-5 space-y-2 font-cinzel font-semibold text-xs uppercase tracking-widest text-slate-800 shadow-xl">
+            <button type="button" onclick="navigateTo('accueil'); toggleMobileMenu(false);" class="mobile-nav-item mobile-nav-accueil flex items-center justify-between w-full text-left py-2.5 border-b border-slate-100">
+                <span>Accueil</span>
+                <span class="mobile-active-pill items-center gap-1 text-[9px] bg-amber-600 text-white px-2 py-0.5 rounded-full font-bold tracking-wider">Page active</span>
+            </button>
+            <button type="button" onclick="navigateTo('actualites'); toggleMobileMenu(false);" class="mobile-nav-item mobile-nav-actualites flex items-center justify-between w-full text-left py-2.5 border-b border-slate-100 font-bold text-amber-700">
+                <span>Actualités</span>
+                <span class="mobile-active-pill items-center gap-1 text-[9px] bg-amber-600 text-white px-2 py-0.5 rounded-full font-bold tracking-wider">Page active</span>
+            </button>
+            <button type="button" onclick="navigateTo('lieu-utile'); toggleMobileMenu(false);" class="mobile-nav-item mobile-nav-lieu-utile flex items-center justify-between w-full text-left py-2.5 border-b border-slate-100 font-bold text-amber-700">
+                <span>Lieu Utile</span>
+                <span class="mobile-active-pill items-center gap-1 text-[9px] bg-amber-600 text-white px-2 py-0.5 rounded-full font-bold tracking-wider">Page active</span>
+            </button>
+            <button type="button" onclick="navigateTo('autres'); toggleMobileMenu(false);" class="mobile-nav-item mobile-nav-autres flex items-center justify-between w-full text-left py-2.5 border-b border-slate-100">
+                <span>Autres</span>
+                <span class="mobile-active-pill items-center gap-1 text-[9px] bg-amber-600 text-white px-2 py-0.5 rounded-full font-bold tracking-wider">Page active</span>
+            </button>
+            <button type="button" onclick="navigateTo('forum'); toggleMobileMenu(false);" class="mobile-nav-item mobile-nav-forum flex items-center justify-between w-full text-left py-2.5 border-b border-slate-100 text-emerald-700">
+                <span>Forum</span>
+                <span class="mobile-active-pill items-center gap-1 text-[9px] bg-amber-600 text-white px-2 py-0.5 rounded-full font-bold tracking-wider">Page active</span>
+            </button>
+            <button type="button" onclick="navigateTo('contact'); toggleMobileMenu(false);" class="mobile-nav-item mobile-nav-contact flex items-center justify-between w-full text-left py-2.5 font-bold text-slate-900">
+                <span>Contact, Siège et Coordonnées</span>
+                <span class="mobile-active-pill items-center gap-1 text-[9px] bg-amber-600 text-white px-2 py-0.5 rounded-full font-bold tracking-wider shrink-0 ml-2">Page active</span>
+            </button>
         </nav>
     </header>
 
@@ -878,16 +917,22 @@
                                 <span class="text-amber-700 font-cinzel font-bold text-xs uppercase tracking-widest">Plan d'Accès Interactif</span>
                                 <h3 class="font-serif font-bold text-2xl text-slate-900 mt-1">Carte du Site Industriel — Bobo-Dioulasso</h3>
                             </div>
-                            <button type="button" onclick="navigateTo('contact')" class="px-5 py-3 rounded-xl copper-btn-bg text-white font-cinzel font-bold text-xs uppercase tracking-wider shadow hover:opacity-95 transition">
-                                Prendre Rendez-vous sur Site
-                            </button>
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <a href="https://www.google.com/maps/search/?api=1&query=11.145000,-4.313917" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-slate-900 text-amber-400 font-cinzel font-bold text-xs uppercase tracking-wider shadow hover:bg-slate-800 transition inline-flex items-center gap-2">
+                                    <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> Ouvrir sur Google Maps
+                                </a>
+                                <button type="button" onclick="navigateTo('contact')" class="px-5 py-3 rounded-xl copper-btn-bg text-white font-cinzel font-bold text-xs uppercase tracking-wider shadow hover:opacity-95 transition">
+                                    Prendre Rendez-vous sur Site
+                                </button>
+                            </div>
                         </div>
-                        <div class="w-full h-80 sm:h-96 rounded-2xl overflow-hidden border border-slate-200 shadow-inner bg-slate-100">
+                        <div class="w-full h-80 sm:h-96 rounded-2xl overflow-hidden border border-slate-200 shadow-inner bg-slate-100 relative">
                             <iframe
-                                src="https://www.google.com/maps?q=11.145000,-4.313917&ll=11.145000,-4.313917&z=17&t=m&hl=fr&output=embed"
+                                id="map-iframe-lieu-utile"
+                                data-map-src="https://maps.google.com/maps?q=11.145000,-4.313917&hl=fr&z=17&output=embed"
+                                src="https://maps.google.com/maps?q=11.145000,-4.313917&hl=fr&z=17&output=embed"
                                 title="Plan d'accès Google Maps vers S.T.A.B. SARL à Bobo-Dioulasso"
-                                class="w-full h-full border-0"
-                                loading="lazy"
+                                class="w-full h-full border-0 block"
                                 referrerpolicy="no-referrer-when-downgrade">
                             </iframe>
                         </div>
@@ -1670,12 +1715,13 @@
                             </a>
                         </div>
 
-                        <div class="w-full h-80 sm:h-96 rounded-2xl overflow-hidden border border-slate-200 shadow-inner bg-slate-100">
+                        <div class="w-full h-80 sm:h-96 rounded-2xl overflow-hidden border border-slate-200 shadow-inner bg-slate-100 relative">
                             <iframe
-                                src="https://www.google.com/maps?q=11.145000,-4.313917&ll=11.145000,-4.313917&z=18&t=m&hl=fr&output=embed"
+                                id="map-iframe-contact"
+                                data-map-src="https://maps.google.com/maps?q=11.145000,-4.313917&hl=fr&z=18&output=embed"
+                                src="https://maps.google.com/maps?q=11.145000,-4.313917&hl=fr&z=18&output=embed"
                                 title="Carte Google Maps centrée sur S.T.A.B. SARL (11°08'42.0&quot;N 4°18'50.1&quot;W) à Bobo-Dioulasso"
-                                class="w-full h-full border-0"
-                                loading="lazy"
+                                class="w-full h-full border-0 block"
                                 referrerpolicy="no-referrer-when-downgrade">
                             </iframe>
                         </div>
@@ -3163,6 +3209,16 @@
             revealElements.forEach(el => revealObserver.observe(el));
         }
 
+        /* Libellés lisibles pour l'indicateur de page active sur mobile */
+        const PAGE_LABELS = {
+            'accueil': 'Accueil',
+            'actualites': 'Actualités',
+            'lieu-utile': 'Lieu Utile',
+            'autres': 'Autres',
+            'forum': 'Forum',
+            'contact': 'Contact'
+        };
+
         /* Navigation SPA entre les pages */
         function navigateTo(pageId) {
             stopAllHoverVideos();
@@ -3181,6 +3237,14 @@
             requestAnimationFrame(() => {
                 requestAnimationFrame(() => {
                     targetPage.classList.add('active-page');
+                    // Rechargement propre de la carte Google Maps sur mobile lorsqu'elle devient visible
+                    const mapIframe = targetPage.querySelector('iframe[data-map-src]');
+                    if (mapIframe) {
+                        const baseSrc = mapIframe.getAttribute('data-map-src');
+                        if (baseSrc) {
+                            mapIframe.src = baseSrc;
+                        }
+                    }
                 });
             });
 
@@ -3201,6 +3265,21 @@
             document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('active-link'));
             const activeLink = document.querySelector(`.nav-${pageId}`);
             if (activeLink) activeLink.classList.add('active-link');
+
+            // Mise à jour de l'indication de page active sur mobile (menu déroulant + badge en-tête)
+            document.querySelectorAll('.mobile-nav-item').forEach(item => {
+                item.classList.remove('active-mobile-link');
+                item.removeAttribute('aria-current');
+            });
+            const activeMobileLink = document.querySelector(`.mobile-nav-${pageId}`);
+            if (activeMobileLink) {
+                activeMobileLink.classList.add('active-mobile-link');
+                activeMobileLink.setAttribute('aria-current', 'page');
+            }
+            const mobileLabel = document.getElementById('mobile-current-page-label');
+            if (mobileLabel) {
+                mobileLabel.textContent = PAGE_LABELS[pageId] || 'Accueil';
+            }
         }
 
         /* Préremplissage sécurisé du sujet de réponse dans le Forum */
@@ -3540,7 +3619,7 @@
 
             const now = Date.now();
             if (now - lastForumSubmitTime < 15000) {
-                showToast('Veuillez patienter 15 secondes avant de soumettre une nouvelle contribution.', true);
+                showToast('Veuillez patienter quelques secondes avant d\'envoyer une nouvelle contribution.', true);
                 return;
             }
 
@@ -3558,44 +3637,40 @@
                 return;
             }
 
-            const btn = document.getElementById('forum-submit-btn');
+            const submitBtn = document.getElementById('forum-submit-btn');
             try {
-                btn.disabled = true;
+                submitBtn.disabled = true;
                 await service.submitForumPostServer({
-                    author: validation.data.author,
-                    category: validation.data.category,
-                    title: validation.data.title,
-                    body: validation.data.body,
+                    ...validation.data,
                     honeypot: ''
                 });
                 lastForumSubmitTime = Date.now();
                 e.target.reset();
-                showToast('Contribution enregistrée avec le statut "En attente". Elle sera visible après validation par la Direction.');
+                showToast('Votre contribution a été transmise à la modération et sera affichée après validation.');
             } catch (err) {
-                showToast(err.message || 'Échec de l\'enregistrement sur le serveur.', true);
+                showToast(err.message || 'Erreur lors de la soumission de votre contribution.', true);
             } finally {
-                btn.disabled = false;
+                submitBtn.disabled = false;
             }
         }
 
-        /* Agrandissement des photos de la galerie Palmarès & Distinctions */
         function openAwardLightbox(cardEl) {
             const img = cardEl.querySelector('img');
-            const title = cardEl.querySelector('h5')?.textContent || '';
-            const desc = cardEl.querySelector('p')?.textContent || '';
+            const title = cardEl.querySelector('h5');
+            const desc = cardEl.querySelector('p');
             if (!img) return;
 
             document.getElementById('lightbox-img').src = img.src;
-            document.getElementById('lightbox-img').alt = title;
-            document.getElementById('lightbox-title').textContent = title;
-            document.getElementById('lightbox-desc').textContent = desc;
+            document.getElementById('lightbox-img').alt = img.alt || 'Distinction S.T.A.B. SARL';
+            document.getElementById('lightbox-title').textContent = title ? title.textContent : '';
+            document.getElementById('lightbox-desc').textContent = desc ? desc.textContent : '';
             openAccessibleModal('award-lightbox', 'lightbox-close-btn');
         }
 
         function closeAwardLightbox(event, forceClose = false) {
-            const lightbox = document.getElementById('award-lightbox');
-            if (!lightbox) return;
-            if (forceClose || (event && event.target === lightbox)) {
+            const modal = document.getElementById('award-lightbox');
+            if (!modal) return;
+            if (forceClose || (event && event.target === modal)) {
                 closeAccessibleModal('award-lightbox');
             }
         }

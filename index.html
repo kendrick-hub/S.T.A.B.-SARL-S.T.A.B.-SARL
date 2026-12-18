@@ -90,7 +90,19 @@
         }
 
         .copper-btn-bg {
-            background: linear-gradient(135deg, #F36F00 0%, #E05E00 100%);
+            background: linear-gradient(135deg, #F36F00 0%, #E05E00 100%) !important;
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+        }
+
+        /* Lisibilité garantie des boutons de filtre sélectionnés sur mobile & ordinateur */
+        .filter-btn.active,
+        .doc-filter-btn.active {
+            background: linear-gradient(135deg, #F36F00 0%, #D45B00 100%) !important;
+            color: #FFFFFF !important;
+            -webkit-text-fill-color: #FFFFFF !important;
+            border-color: #D45B00 !important;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
         }
 
         .stab-corner-curve {
@@ -1622,6 +1634,27 @@
                                 <p class="text-stone-600 text-xs font-normal mt-2 leading-relaxed">
                                     Huiles végétales raffinées d'une grande pureté, extraites et conditionnées selon des protocoles sanitaires rigoureux dans notre unité de Bobo-Dioulasso.
                                 </p>
+
+                                <!-- Commande WhatsApp & Mention tarifaire -->
+                                <div class="mt-4 pt-3.5 border-t border-[#E5DEC9] space-y-2.5">
+                                    <span class="block text-[10px] font-cinzel font-bold uppercase tracking-wider text-stone-700">
+                                        <i class="fa-brands fa-whatsapp text-emerald-600 mr-1" aria-hidden="true"></i> Commander sur WhatsApp :
+                                    </span>
+                                    <div class="grid grid-cols-2 gap-2">
+                                        <a href="https://wa.me/22676077288?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20Huiles%20Raffin%C3%A9es%20Marque%20ETALOR%20(P%C3%B4le%20Ol%C3%A9agineux%20-%20Huiles%20v%C3%A9g%C3%A9tales%20raffin%C3%A9es%20conditionn%C3%A9es%20%C3%A0%20Bobo-Dioulasso).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Huiles Raffinées Marque ETALOR sur WhatsApp au +226 76 07 72 88" class="px-2.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 76 07 72 88</span>
+                                        </a>
+                                        <a href="https://wa.me/22660905958?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20Huiles%20Raffin%C3%A9es%20Marque%20ETALOR%20(P%C3%B4le%20Ol%C3%A9agineux%20-%20Huiles%20v%C3%A9g%C3%A9tales%20raffin%C3%A9es%20conditionn%C3%A9es%20%C3%A0%20Bobo-Dioulasso).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Huiles Raffinées Marque ETALOR sur WhatsApp au +226 60 90 59 58" class="px-2.5 py-2 rounded-xl bg-[#184E32] hover:opacity-95 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 60 90 59 58</span>
+                                        </a>
+                                    </div>
+                                    <p class="text-[11px] text-[#D45B00] font-medium bg-[#FFF3E8] border border-[#F36F00]/25 rounded-xl px-3 py-1.5 flex items-start gap-1.5">
+                                        <i class="fa-solid fa-circle-info mt-0.5 shrink-0" aria-hidden="true"></i>
+                                        <span>Note : Les prix ne sont pas fixes et peuvent changer selon les quantités et le marché.</span>
+                                    </p>
+                                </div>
                             </div>
                             <div class="px-6 py-4 bg-[#F4EFE6] border-t border-[#E5DEC9] flex items-center justify-between text-[11px] font-cinzel text-stone-600">
                                 <span><i class="fa-solid fa-industry text-[#F36F00] mr-1" aria-hidden="true"></i> Usine Bobo-Dioulasso</span>
@@ -1653,6 +1686,27 @@
                                 <p class="text-stone-600 text-xs font-normal mt-2 leading-relaxed">
                                     Beurre nourrissant, hydratant et cosmétique, 100% naturel et pur, riche en vitamines A et E, issu d'amandes sélectionnées du territoire burkinabè pour la cosmétique et l'agroalimentaire.
                                 </p>
+
+                                <!-- Commande WhatsApp & Mention tarifaire -->
+                                <div class="mt-4 pt-3.5 border-t border-[#E5DEC9] space-y-2.5">
+                                    <span class="block text-[10px] font-cinzel font-bold uppercase tracking-wider text-stone-700">
+                                        <i class="fa-brands fa-whatsapp text-emerald-600 mr-1" aria-hidden="true"></i> Commander sur WhatsApp :
+                                    </span>
+                                    <div class="grid grid-cols-2 gap-2">
+                                        <a href="https://wa.me/22676077288?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20Beurre%20de%20Karit%C3%A9%20ETALOR%20(100%25%20naturel%20et%20pur%2C%20riche%20en%20vitamines%20A%20et%20E%2C%20Origine%20Burkina).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Beurre de Karité ETALOR sur WhatsApp au +226 76 07 72 88" class="px-2.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 76 07 72 88</span>
+                                        </a>
+                                        <a href="https://wa.me/22660905958?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20Beurre%20de%20Karit%C3%A9%20ETALOR%20(100%25%20naturel%20et%20pur%2C%20riche%20en%20vitamines%20A%20et%20E%2C%20Origine%20Burkina).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Beurre de Karité ETALOR sur WhatsApp au +226 60 90 59 58" class="px-2.5 py-2 rounded-xl bg-[#184E32] hover:opacity-95 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 60 90 59 58</span>
+                                        </a>
+                                    </div>
+                                    <p class="text-[11px] text-[#D45B00] font-medium bg-[#FFF3E8] border border-[#F36F00]/25 rounded-xl px-3 py-1.5 flex items-start gap-1.5">
+                                        <i class="fa-solid fa-circle-info mt-0.5 shrink-0" aria-hidden="true"></i>
+                                        <span>Note : Les prix ne sont pas fixes et peuvent changer selon les quantités et le marché.</span>
+                                    </p>
+                                </div>
                             </div>
                             <div class="px-6 py-4 bg-[#F4EFE6] border-t border-[#E5DEC9] flex items-center justify-between text-[11px] font-cinzel">
                                 <span class="text-stone-600">100% Naturel</span>
@@ -1687,6 +1741,27 @@
                                 <p class="text-stone-600 text-xs font-normal mt-2 leading-relaxed">
                                     Transformation industrielle du maïs blanc et jaune en sous-produits céréaliers : farines fines, brisures et couscous de maïs adaptés aux habitudes culinaires ouest-africaines.
                                 </p>
+
+                                <!-- Commande WhatsApp & Mention tarifaire -->
+                                <div class="mt-4 pt-3.5 border-t border-[#E5DEC9] space-y-2.5">
+                                    <span class="block text-[10px] font-cinzel font-bold uppercase tracking-wider text-stone-700">
+                                        <i class="fa-brands fa-whatsapp text-emerald-600 mr-1" aria-hidden="true"></i> Commander sur WhatsApp :
+                                    </span>
+                                    <div class="grid grid-cols-2 gap-2">
+                                        <a href="https://wa.me/22676077288?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20C%C3%A9r%C3%A9ales%20Ma%C3%AFs%20DOUMOU%20KAFA%20(Farine%20de%20ma%C3%AFs%2C%20Brisure%20de%20ma%C3%AFs%20et%20Couscous%20de%20ma%C3%AFs%20blanc%20et%20jaune).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Céréales Maïs DOUMOU KAFA sur WhatsApp au +226 76 07 72 88" class="px-2.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 76 07 72 88</span>
+                                        </a>
+                                        <a href="https://wa.me/22660905958?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20C%C3%A9r%C3%A9ales%20Ma%C3%AFs%20DOUMOU%20KAFA%20(Farine%20de%20ma%C3%AFs%2C%20Brisure%20de%20ma%C3%AFs%20et%20Couscous%20de%20ma%C3%AFs%20blanc%20et%20jaune).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Céréales Maïs DOUMOU KAFA sur WhatsApp au +226 60 90 59 58" class="px-2.5 py-2 rounded-xl bg-[#184E32] hover:opacity-95 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 60 90 59 58</span>
+                                        </a>
+                                    </div>
+                                    <p class="text-[11px] text-[#D45B00] font-medium bg-[#FFF3E8] border border-[#F36F00]/25 rounded-xl px-3 py-1.5 flex items-start gap-1.5">
+                                        <i class="fa-solid fa-circle-info mt-0.5 shrink-0" aria-hidden="true"></i>
+                                        <span>Note : Les prix ne sont pas fixes et peuvent changer selon les quantités et le marché.</span>
+                                    </p>
+                                </div>
                             </div>
                             <div class="px-6 py-4 bg-[#F4EFE6] border-t border-[#E5DEC9] flex items-center justify-between text-[11px] font-cinzel text-stone-600">
                                 <span><i class="fa-solid fa-wheat-awn text-[#F36F00] mr-1" aria-hidden="true"></i> Maïs Blanc &amp; Jaune</span>
@@ -1721,6 +1796,27 @@
                                 <p class="text-stone-600 text-xs font-normal mt-2 leading-relaxed">
                                     Aliments équilibrés à haute valeur nutritive pour bétail et volaille sous la marque <strong>Bèguè Balo</strong> et <strong>Tourteau de Soja</strong> protéiné pour les provenderies.
                                 </p>
+
+                                <!-- Commande WhatsApp & Mention tarifaire -->
+                                <div class="mt-4 pt-3.5 border-t border-[#E5DEC9] space-y-2.5">
+                                    <span class="block text-[10px] font-cinzel font-bold uppercase tracking-wider text-stone-700">
+                                        <i class="fa-brands fa-whatsapp text-emerald-600 mr-1" aria-hidden="true"></i> Commander sur WhatsApp :
+                                    </span>
+                                    <div class="grid grid-cols-2 gap-2">
+                                        <a href="https://wa.me/22676077288?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20Aliments%20B%C3%A8gu%C3%A8%20Balo%20%26%20Tourteau%20de%20Soja%20(Aliments%20b%C3%A9tail%20et%20volaille%20%C3%A0%20haute%20valeur%20nutritive%20et%20Tourteau%20de%20Soja%20prot%C3%A9in%C3%A9).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Aliments Bèguè Balo et Tourteau de Soja sur WhatsApp au +226 76 07 72 88" class="px-2.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 76 07 72 88</span>
+                                        </a>
+                                        <a href="https://wa.me/22660905958?text=Bonjour%20S.T.A.B.%20SARL%2C%20je%20souhaite%20commander%20le%20produit%20%3A%20Aliments%20B%C3%A8gu%C3%A8%20Balo%20%26%20Tourteau%20de%20Soja%20(Aliments%20b%C3%A9tail%20et%20volaille%20%C3%A0%20haute%20valeur%20nutritive%20et%20Tourteau%20de%20Soja%20prot%C3%A9in%C3%A9).%20Merci%20de%20me%20communiquer%20le%20tarif%20actuel." target="_blank" rel="noopener noreferrer" aria-label="Commander Aliments Bèguè Balo et Tourteau de Soja sur WhatsApp au +226 60 90 59 58" class="px-2.5 py-2 rounded-xl bg-[#184E32] hover:opacity-95 text-white font-cinzel font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm transition">
+                                            <i class="fa-brands fa-whatsapp text-xs" aria-hidden="true"></i>
+                                            <span>+226 60 90 59 58</span>
+                                        </a>
+                                    </div>
+                                    <p class="text-[11px] text-[#D45B00] font-medium bg-[#FFF3E8] border border-[#F36F00]/25 rounded-xl px-3 py-1.5 flex items-start gap-1.5">
+                                        <i class="fa-solid fa-circle-info mt-0.5 shrink-0" aria-hidden="true"></i>
+                                        <span>Note : Les prix ne sont pas fixes et peuvent changer selon les quantités et le marché.</span>
+                                    </p>
+                                </div>
                             </div>
                             <div class="px-6 py-4 bg-[#F4EFE6] border-t border-[#E5DEC9] flex items-center justify-between text-[11px] font-cinzel text-stone-600">
                                 <span><i class="fa-solid fa-cow text-[#184E32] mr-1" aria-hidden="true"></i> Filière Élevage</span>
@@ -2385,18 +2481,18 @@
             </div>
         </div>
 
-        <!-- Modale Pop-up Page Facebook Officielle S.T.A.B. SARL -->
-        <div id="facebook-popup-modal" role="dialog" aria-modal="true" aria-labelledby="facebook-modal-title" onclick="closeFacebookPopup(event)" class="fixed inset-0 z-50 hidden bg-stone-950/80 backdrop-blur-md items-center justify-center p-4">
-            <div class="relative max-w-lg w-full bg-[#FAF7F2] border-2 border-[#1877F2]/40 rounded-3xl overflow-hidden shadow-2xl">
+        <!-- Modale Pop-up Page Facebook Officielle S.T.A.B. SARL (Responsive Desktop & Mobile) -->
+        <div id="facebook-popup-modal" role="dialog" aria-modal="true" aria-labelledby="facebook-modal-title" onclick="closeFacebookPopup(event)" class="fixed inset-0 z-50 hidden bg-stone-950/80 backdrop-blur-md items-center justify-center p-3 sm:p-6 overflow-y-auto">
+            <div class="relative w-full max-w-[540px] max-h-[90vh] flex flex-col bg-[#FAF7F2] border-2 border-[#1877F2]/40 rounded-3xl overflow-hidden shadow-2xl my-auto">
                 <!-- En-tête bleu Facebook institutionnel -->
-                <div class="bg-gradient-to-r from-[#1877F2] to-[#0D5DC7] text-white px-6 py-4 flex items-center justify-between gap-3">
-                    <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-2xl bg-white/15 flex items-center justify-center text-xl">
+                <div class="bg-gradient-to-r from-[#1877F2] to-[#0D5DC7] text-white px-5 py-3.5 flex items-center justify-between gap-3 shrink-0">
+                    <div class="flex items-center gap-3 min-w-0">
+                        <div class="w-9 h-9 rounded-2xl bg-white/15 flex items-center justify-center text-lg shrink-0">
                             <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
                         </div>
-                        <div>
+                        <div class="min-w-0">
                             <span class="font-cinzel font-bold text-[10px] uppercase tracking-widest text-white/85 block">Réseau Social Officiel</span>
-                            <h3 id="facebook-modal-title" class="font-serif font-bold text-base sm:text-lg leading-tight">Page Facebook — S.T.A.B. SARL</h3>
+                            <h3 id="facebook-modal-title" class="font-serif font-bold text-sm sm:text-base leading-tight truncate">Page Facebook — S.T.A.B. SARL</h3>
                         </div>
                     </div>
                     <button id="facebook-modal-close-btn" type="button" onclick="closeFacebookPopup(event, true)" aria-label="Fermer la fenêtre Facebook" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white hover:text-[#1877F2] text-white flex items-center justify-center transition shrink-0">
@@ -2404,20 +2500,20 @@
                     </button>
                 </div>
 
-                <!-- Contenu : Intégration officielle + Lien direct sécurisé -->
-                <div class="p-4 sm:p-5 space-y-4">
-                    <div class="flex items-center gap-3 p-3 rounded-2xl bg-[#F4EFE6] border border-[#E2D9C8]">
-                        <img src="https://i.postimg.cc/D0B0ZWwZ/image.png" alt="Logo officiel S.T.A.B. SARL" class="w-11 h-11 rounded-xl bg-white p-1 object-contain border border-[#E2D9C8] shrink-0">
+                <!-- Contenu défilable : Intégration officielle + Lien direct sécurisé -->
+                <div class="p-4 sm:p-5 space-y-3.5 overflow-y-auto flex-1 min-h-0">
+                    <div class="flex items-center gap-3 p-2.5 sm:p-3 rounded-2xl bg-[#F4EFE6] border border-[#E2D9C8]">
+                        <img src="https://i.postimg.cc/D0B0ZWwZ/image.png" alt="Logo officiel S.T.A.B. SARL" class="w-10 h-10 rounded-xl bg-white p-1 object-contain border border-[#E2D9C8] shrink-0">
                         <div class="min-w-0">
                             <strong class="font-brand-title text-stone-900 text-sm block truncate">S.T.A.B. SARL</strong>
-                            <span class="text-[11px] text-stone-600 block">Société de Transformation Agro-Alimentaire du Burkina</span>
+                            <span class="text-[11px] text-stone-600 block truncate">Société de Transformation Agro-Alimentaire du Burkina</span>
                         </div>
                     </div>
 
-                    <!-- Plugin Facebook Page Embed -->
-                    <div id="facebook-embed-wrapper" class="w-full rounded-2xl overflow-hidden border border-[#E2D9C8] bg-white flex items-center justify-center min-h-[380px]"></div>
+                    <!-- Plugin Facebook Page Embed responsive -->
+                    <div id="facebook-embed-wrapper" class="w-full rounded-2xl overflow-hidden border border-[#E2D9C8] bg-white flex items-center justify-center h-[280px] sm:h-[340px]"></div>
 
-                    <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-1 shrink-0">
                         <span class="text-[11px] text-stone-500">Suivez nos publications et événements officiels</span>
                         <a href="https://www.facebook.com/profile.php?id=61574785665345" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-[#1877F2] hover:bg-[#1464D0] text-white font-cinzel font-bold text-[11px] uppercase tracking-wider shadow-md inline-flex items-center gap-2 transition">
                             <i class="fa-brands fa-facebook" aria-hidden="true"></i>
@@ -2521,580 +2617,172 @@
                     if (!/^[a-zA-Z0-9_-]{11}$/.test(videoId)) {
                         return { valid: false, reason: 'Identifiant de vidéo YouTube invalide.' };
                     }
-                    return {
-                        valid: true,
-                        type: 'iframe',
-                        src: `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`
-                    };
+                    return { valid: true, type: 'iframe', src: `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0` };
                 }
 
                 if (hostname.includes('vimeo.com')) {
-                    const match = parsed.pathname.match(/\/(?:video\/|reviews\/[^/]+\/videos\/)?(\d+)/);
-                    if (!match || !match[1]) {
+                    if (hostname === 'player.vimeo.com' && parsed.pathname.startsWith('/video/')) {
+                        const cleanEmbed = new URL(parsed.toString());
+                        cleanEmbed.searchParams.set('autoplay', '1');
+                        return { valid: true, type: 'iframe', src: cleanEmbed.toString() };
+                    }
+                    const segments = parsed.pathname.split('/').filter(Boolean);
+                    const vimeoId = segments[0] || '';
+                    const vimeoHash = segments[1] || '';
+                    if (!/^\d{5,15}$/.test(vimeoId)) {
                         return { valid: false, reason: 'Identifiant de vidéo Vimeo invalide.' };
                     }
-                    return {
-                        valid: true,
-                        type: 'iframe',
-                        src: `https://player.vimeo.com/video/${match[1]}?autoplay=1&title=0&byline=0&portrait=0&autopause=0`
-                    };
+                    const hashQuery = /^[a-zA-Z0-9]{6,20}$/.test(vimeoHash) ? `h=${vimeoHash}&` : '';
+                    return { valid: true, type: 'iframe', src: `https://player.vimeo.com/video/${vimeoId}?${hashQuery}autoplay=1` };
                 }
 
                 if (hostname.includes('facebook.com') || hostname === 'fb.watch') {
-                    const encodedHref = encodeURIComponent(parsed.toString());
                     return {
                         valid: true,
                         type: 'iframe',
-                        src: `https://www.facebook.com/plugins/video.php?href=${encodedHref}&show_text=false&autoplay=true`
+                        src: `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(parsed.toString())}&show_text=0&autoplay=1`
                     };
                 }
 
-                return { valid: false, reason: 'Format vidéo non pris en charge.' };
-            },
-
-            validateNewsPayload(raw) {
-                const type = raw.type === 'video' ? 'video' : 'article';
-                const badge = this.sanitizeText(raw.badge, 40);
-                const location = this.sanitizeText(raw.location, 80);
-                const title = this.sanitizeText(raw.title, 140);
-                const desc = this.sanitizeText(raw.desc, 1000);
-                const imageUrl = typeof raw.imageUrl === 'string' ? raw.imageUrl.trim() : '';
-                const videoUrl = typeof raw.videoUrl === 'string' ? raw.videoUrl.trim() : '';
-
-                if (badge.length < 2 || location.length < 3 || title.length < 5 || desc.length < 10) {
-                    return { valid: false, error: 'Veuillez remplir tous les champs obligatoires avec une longueur valide.' };
-                }
-                if (!this.isValidHttpsUrl(imageUrl)) {
-                    return { valid: false, error: 'L\'URL de l\'image doit être une adresse HTTPS valide.' };
-                }
-                if (type === 'video') {
-                    const videoCheck = this.parseVideoSource(videoUrl);
-                    if (!videoCheck.valid) {
-                        return { valid: false, error: videoCheck.reason };
-                    }
-                }
-                return {
-                    valid: true,
-                    data: { type, badge, location, title, imageUrl, videoUrl: type === 'video' ? videoUrl : '', desc }
-                };
-            },
-
-            validateForumPayload(raw) {
-                const author = this.sanitizeText(raw.author, 80);
-                const category = this.sanitizeText(raw.category, 60);
-                const title = this.sanitizeText(raw.title, 140);
-                const body = this.sanitizeText(raw.body, 1200);
-                const status = ['pending', 'approved', 'rejected'].includes(raw.status) ? raw.status : 'pending';
-
-                if (author.length < 2 || title.length < 5 || body.length < 10) {
-                    return { valid: false, error: 'Vérifiez la longueur de votre nom, sujet et message.' };
-                }
-                if (this.FORBIDDEN_WORDS_PATTERN.test(`${author} ${title} ${body}`)) {
-                    return { valid: false, error: 'Contenu rejeté par le filtre de sécurité.' };
-                }
-                return {
-                    valid: true,
-                    data: { author, category, title, body, status }
-                };
-            },
-
-            validateContactPayload(raw) {
-                const name = this.sanitizeText(raw.name, 100);
-                const info = this.sanitizeText(raw.info, 120);
-                const subject = this.sanitizeText(raw.subject, 150);
-                const message = this.sanitizeText(raw.message, 2000);
-
-                if (name.length < 2 || info.length < 5 || subject.length < 3 || message.length < 10) {
-                    return { valid: false, error: 'Veuillez renseigner correctement tous les champs du formulaire.' };
-                }
-                return {
-                    valid: true,
-                    data: { name, info, subject, message }
-                };
+                return { valid: false, reason: 'Format vidéo non reconnu.' };
             }
         };
     </script>
 
     <!-- =========================================================
-         SERVICE FIREBASE PRODUCTION (APP CHECK, AUTH, FIRESTORE, CLOUD FUNCTIONS)
-    ========================================================== -->
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-        import {
-            initializeAppCheck,
-            ReCaptchaV3Provider
-        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app-check.js";
-        import {
-            getAuth,
-            signInAnonymously,
-            signInWithEmailAndPassword,
-            signOut,
-            onAuthStateChanged
-        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import {
-            getFirestore,
-            collection,
-            addDoc,
-            updateDoc,
-            deleteDoc,
-            doc,
-            query,
-            where,
-            orderBy,
-            limit,
-            onSnapshot,
-            serverTimestamp
-        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-        import {
-            getFunctions,
-            httpsCallable
-        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-functions.js";
-
-        window.STAB_DB_SERVICE = {
-            configured: false,
-            ready: false,
-            db: null,
-            auth: null,
-            functions: null,
-            user: null,
-            isAdmin: false,
-            unsubAdminForum: null,
-            unsubAdminContacts: null,
-            newsCache: [],
-
-            isFirebaseConfigValid(cfg) {
-                if (!cfg || typeof cfg !== 'object') return false;
-                if (!cfg.apiKey || !cfg.projectId || !cfg.appId) return false;
-                if (String(cfg.apiKey).startsWith('REMPLACER_') || String(cfg.projectId).startsWith('REMPLACER_')) {
-                    return false;
-                }
-                return true;
-            },
-
-            async init() {
-                try {
-                    const envConfig = window.STAB_FIREBASE_CONFIG || null;
-                    if (!this.isFirebaseConfigValid(envConfig)) {
-                        window.updateAdminUIState();
-                        return;
-                    }
-
-                    const app = initializeApp(envConfig);
-
-                    if (window.STAB_APP_CHECK_SITE_KEY && !String(window.STAB_APP_CHECK_SITE_KEY).startsWith('REMPLACER_')) {
-                        initializeAppCheck(app, {
-                            provider: new ReCaptchaV3Provider(window.STAB_APP_CHECK_SITE_KEY),
-                            isTokenAutoRefreshEnabled: true
-                        });
-                    }
-
-                    this.auth = getAuth(app);
-                    this.db = getFirestore(app);
-                    this.functions = getFunctions(app, window.STAB_FUNCTIONS_REGION || 'europe-west1');
-                    this.configured = true;
-
-                    onAuthStateChanged(this.auth, async (user) => {
-                        this.user = user;
-                        if (user && !user.isAnonymous) {
-                            try {
-                                const tokenResult = await user.getIdTokenResult(true);
-                                this.isAdmin = tokenResult.claims && tokenResult.claims.admin === true;
-                            } catch (_) {
-                                this.isAdmin = false;
-                            }
-                        } else {
-                            this.isAdmin = false;
-                        }
-
-                        if (this.isAdmin) {
-                            this.listenToAdminModeration();
-                        } else {
-                            this.stopAdminListeners();
-                        }
-
-                        window.updateAdminUIState();
-                        window.syncDynamicNewsList(this.newsCache);
-                    });
-
-                    if (!this.auth.currentUser) {
-                        await signInAnonymously(this.auth);
-                    }
-
-                    this.ready = true;
-                    this.listenToNews();
-                    this.listenToApprovedForum();
-                } catch (err) {
-                    console.error('Erreur initialisation Firebase Production :', err);
-                    window.updateAdminUIState();
-                }
-            },
-
-            async loginAdmin(email, password) {
-                if (!this.configured || !this.auth) {
-                    throw new Error('Firebase Authentication n\'est pas configuré dans firebase-config.js.');
-                }
-                const cred = await signInWithEmailAndPassword(this.auth, email, password);
-                const tokenResult = await cred.user.getIdTokenResult(true);
-                if (!tokenResult.claims || tokenResult.claims.admin !== true) {
-                    await signOut(this.auth);
-                    await signInAnonymously(this.auth);
-                    throw new Error('Accès refusé : ce compte ne possède pas le Custom Claim admin: true.');
-                }
-                this.isAdmin = true;
-                this.listenToAdminModeration();
-                window.updateAdminUIState();
-                window.syncDynamicNewsList(this.newsCache);
-                return cred.user;
-            },
-
-            async logoutAdmin() {
-                if (!this.configured || !this.auth) return;
-                this.stopAdminListeners();
-                await signOut(this.auth);
-                await signInAnonymously(this.auth);
-                this.isAdmin = false;
-                window.updateAdminUIState();
-                window.syncDynamicNewsList(this.newsCache);
-            },
-
-            async saveNewsItem(newsData, editId = '') {
-                if (!this.ready || !this.user || !this.isAdmin) {
-                    throw new Error('Action refusée : authentification administrateur requise.');
-                }
-                if (editId) {
-                    const docRef = doc(this.db, 'actualites', editId);
-                    await updateDoc(docRef, {
-                        ...newsData,
-                        updatedBy: this.user.uid,
-                        updatedAt: serverTimestamp()
-                    });
-                } else {
-                    const ref = collection(this.db, 'actualites');
-                    await addDoc(ref, {
-                        ...newsData,
-                        authorUid: this.user.uid,
-                        createdAt: serverTimestamp()
-                    });
-                }
-            },
-
-            async deleteNewsItem(docId) {
-                if (!this.ready || !this.user || !this.isAdmin || !docId) {
-                    throw new Error('Suppression refusée : droits administrateur requis.');
-                }
-                await deleteDoc(doc(this.db, 'actualites', docId));
-            },
-
-            listenToNews() {
-                if (!this.ready || !this.db) return;
-                const q = query(collection(this.db, 'actualites'), orderBy('createdAt', 'desc'), limit(24));
-                onSnapshot(q, (snapshot) => {
-                    const items = [];
-                    snapshot.forEach((docSnap) => {
-                        items.push({ id: docSnap.id, ...docSnap.data() });
-                    });
-                    this.newsCache = items;
-                    window.syncDynamicNewsList(items);
-                }, (err) => {
-                    console.error('Erreur lecture actualités :', err);
-                });
-            },
-
-            listenToApprovedForum() {
-                if (!this.ready || !this.db) return;
-                const q = query(
-                    collection(this.db, 'forum_posts'),
-                    where('status', '==', 'approved'),
-                    orderBy('createdAt', 'desc'),
-                    limit(40)
-                );
-                onSnapshot(q, (snapshot) => {
-                    const posts = [];
-                    snapshot.forEach((docSnap) => {
-                        posts.push({ id: docSnap.id, ...docSnap.data() });
-                    });
-                    window.syncDynamicForumList(posts);
-                }, (err) => {
-                    console.error('Erreur lecture forum approuvé :', err);
-                });
-            },
-
-            async submitForumPostServer(postData) {
-                if (!this.ready || !this.functions) {
-                    throw new Error('Service serveur indisponible.');
-                }
-                const submitFn = httpsCallable(this.functions, 'submitForumPost');
-                const result = await submitFn(postData);
-                return result.data;
-            },
-
-            listenToAdminModeration() {
-                if (!this.isAdmin || !this.db) return;
-                this.stopAdminListeners();
-
-                const qForum = query(collection(this.db, 'forum_posts'), orderBy('createdAt', 'desc'), limit(60));
-                this.unsubAdminForum = onSnapshot(qForum, (snapshot) => {
-                    const allPosts = [];
-                    snapshot.forEach((docSnap) => {
-                        allPosts.push({ id: docSnap.id, ...docSnap.data() });
-                    });
-                    window.renderAdminForumModeration(allPosts);
-                });
-
-                const qContacts = query(collection(this.db, 'contacts'), orderBy('createdAt', 'desc'), limit(40));
-                this.unsubAdminContacts = onSnapshot(qContacts, (snapshot) => {
-                    const messages = [];
-                    snapshot.forEach((docSnap) => {
-                        messages.push({ id: docSnap.id, ...docSnap.data() });
-                    });
-                    window.renderAdminContactsList(messages);
-                });
-            },
-
-            stopAdminListeners() {
-                if (this.unsubAdminForum) {
-                    this.unsubAdminForum();
-                    this.unsubAdminForum = null;
-                }
-                if (this.unsubAdminContacts) {
-                    this.unsubAdminContacts();
-                    this.unsubAdminContacts = null;
-                }
-            },
-
-            async moderateForumPost(postId, newStatus) {
-                if (!this.isAdmin || !this.db || !postId) {
-                    throw new Error('Opération réservée aux administrateurs.');
-                }
-                if (!['approved', 'rejected', 'pending'].includes(newStatus)) {
-                    throw new Error('Statut de modération invalide.');
-                }
-                await updateDoc(doc(this.db, 'forum_posts', postId), {
-                    status: newStatus,
-                    moderatedBy: this.user.uid,
-                    moderatedAt: serverTimestamp()
-                });
-            },
-
-            async deleteForumPost(postId) {
-                if (!this.isAdmin || !this.db || !postId) {
-                    throw new Error('Suppression réservée aux administrateurs.');
-                }
-                await deleteDoc(doc(this.db, 'forum_posts', postId));
-            },
-
-            async submitContactServer(contactData) {
-                if (!this.ready || !this.functions) {
-                    throw new Error('Service serveur indisponible.');
-                }
-                const contactFn = httpsCallable(this.functions, 'submitContactMessage');
-                const result = await contactFn(contactData);
-                return result.data;
-            }
-        };
-
-        window.STAB_DB_SERVICE.init();
-    </script>
-
-    <!-- =========================================================
-         LOGIQUE D'INTERFACE, NAVIGATION, MODALES & RENDU SÉCURISÉ
+         LOGIQUE UI, NAVIGATION, POP-UPS COIN ORANGE & COOKIES
     ========================================================== -->
     <script>
+        let currentPage = 'accueil';
         let lastFocusedElement = null;
-        let lastForumSubmitTime = 0;
+        let activeDomainCardForEdit = null;
+        let cornerPopupSequenceTimeout = null;
+        let cornerPopupStep = 0;
 
-        /* Gestion des modales avec sauvegarde du focus et fermeture via Échap */
-        function openAccessibleModal(modalId, initialFocusId) {
-            const modal = document.getElementById(modalId);
-            if (!modal) return;
-            lastFocusedElement = document.activeElement;
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            const focusTarget = initialFocusId ? document.getElementById(initialFocusId) : modal.querySelector('button, input');
-            if (focusTarget) focusTarget.focus();
-        }
-
-        function closeAccessibleModal(modalId) {
-            const modal = document.getElementById(modalId);
-            if (!modal || modal.classList.contains('hidden')) return;
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
-                lastFocusedElement.focus();
-            }
-        }
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeAllCornerPopups();
-                closeAwardLightbox(null, true);
-                closeNewsAdminModal(null, true);
-                closeVideoModal(null, true);
-                closeFacebookPopup(null, true);
-            }
-        });
-
-        /* =========================================================
-           MODALE POP-UP PAGE FACEBOOK OFFICIELLE S.T.A.B. SARL
-        ========================================================== */
-        const STAB_FACEBOOK_PAGE_URL = 'https://www.facebook.com/profile.php?id=61574785665345';
-
-        function openFacebookPopup() {
-            const wrapper = document.getElementById('facebook-embed-wrapper');
-            if (wrapper && !wrapper.querySelector('iframe')) {
-                const iframe = document.createElement('iframe');
-                const encodedUrl = encodeURIComponent(STAB_FACEBOOK_PAGE_URL);
-                iframe.src = `https://www.facebook.com/plugins/page.php?href=${encodedUrl}&tabs=timeline&width=460&height=420&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true`;
-                iframe.title = 'Page Facebook officielle S.T.A.B. SARL';
-                iframe.className = 'w-full h-[420px] border-0 block';
-                iframe.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share';
-                iframe.loading = 'lazy';
-                iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-                wrapper.appendChild(iframe);
-            }
-            openAccessibleModal('facebook-popup-modal', 'facebook-modal-close-btn');
-        }
-
-        function closeFacebookPopup(event, forceClose = false) {
-            const modal = document.getElementById('facebook-popup-modal');
-            if (!modal) return;
-            if (forceClose || (event && event.target === modal)) {
-                closeAccessibleModal('facebook-popup-modal');
-            }
-        }
-
-        /* =========================================================
-           GESTION DES POP-UPS ISSUS DU COIN ORANGE EN HAUT À DROITE
-        ========================================================== */
-        let cornerPopupTimers = [];
-        let currentCornerStep = 0;
-
-        function clearCornerPopupTimers() {
-            cornerPopupTimers.forEach(t => clearTimeout(t));
-            cornerPopupTimers = [];
-        }
-
-        function showCornerStep(stepNumber) {
+        /* -------------------------------------------------------
+           GESTION DES POP-UPS ISSUS DU COIN ORANGE & COOKIES
+        -------------------------------------------------------- */
+        function playCornerPopupsSequence(isManualReplay = false) {
             const backdrop = document.getElementById('corner-popup-backdrop');
             const cornerBtn = document.getElementById('header-orange-corner');
-            const stepWelcome = document.getElementById('corner-step-welcome');
-            const stepQuality = document.getElementById('corner-step-quality');
-            if (!backdrop || !stepWelcome || !stepQuality) return;
+            const welcomeStep = document.getElementById('corner-step-welcome');
+            const qualityStep = document.getElementById('corner-step-quality');
+            if (!backdrop || !welcomeStep || !qualityStep) return;
 
-            currentCornerStep = stepNumber;
-            backdrop.classList.remove('retracting');
-
-            if (stepNumber === 1) {
-                stepWelcome.classList.remove('hidden');
-                stepQuality.classList.add('hidden');
-            } else {
-                stepWelcome.classList.add('hidden');
-                stepQuality.classList.remove('hidden');
+            if (cornerPopupSequenceTimeout) {
+                clearTimeout(cornerPopupSequenceTimeout);
+                cornerPopupSequenceTimeout = null;
             }
 
+            if (!isManualReplay) {
+                try {
+                    if (sessionStorage.getItem('stab_corner_popups_shown') === '1') {
+                        return;
+                    }
+                    sessionStorage.setItem('stab_corner_popups_shown', '1');
+                } catch (_) {}
+            }
+
+            cornerPopupStep = 1;
+            welcomeStep.classList.remove('hidden');
+            qualityStep.classList.add('hidden');
+            backdrop.classList.remove('retracting');
+
             if (cornerBtn) cornerBtn.classList.add('corner-expanded');
+
             requestAnimationFrame(() => {
                 backdrop.classList.add('active');
             });
+
+            cornerPopupSequenceTimeout = setTimeout(() => {
+                if (cornerPopupStep === 1 && backdrop.classList.contains('active')) {
+                    advanceToQualityPopup();
+                }
+            }, 3400);
         }
 
         function advanceToQualityPopup() {
-            clearCornerPopupTimers();
             const backdrop = document.getElementById('corner-popup-backdrop');
-            if (!backdrop) return;
+            const welcomeStep = document.getElementById('corner-step-welcome');
+            const qualityStep = document.getElementById('corner-step-quality');
+            if (!backdrop || !welcomeStep || !qualityStep) return;
 
-            // Rétraction rapide vers le coin orange puis redéploiement de la Politique Qualité
-            backdrop.classList.add('retracting');
+            if (cornerPopupSequenceTimeout) {
+                clearTimeout(cornerPopupSequenceTimeout);
+                cornerPopupSequenceTimeout = null;
+            }
+
+            cornerPopupStep = 2;
             backdrop.classList.remove('active');
+            backdrop.classList.add('retracting');
 
-            const t1 = setTimeout(() => {
-                showCornerStep(2);
-                // Fermeture automatique douce vers le coin orange après lecture
-                const t2 = setTimeout(() => {
-                    closeAllCornerPopups();
-                }, 9500);
-                cornerPopupTimers.push(t2);
-            }, 680);
-            cornerPopupTimers.push(t1);
+            setTimeout(() => {
+                welcomeStep.classList.add('hidden');
+                qualityStep.classList.remove('hidden');
+                backdrop.classList.remove('retracting');
+
+                requestAnimationFrame(() => {
+                    backdrop.classList.add('active');
+                });
+            }, 520);
         }
 
         function dismissCurrentCornerPopup() {
-            if (currentCornerStep === 1) {
+            if (cornerPopupStep === 1) {
                 advanceToQualityPopup();
             } else {
                 closeAllCornerPopups();
             }
         }
 
-        function handleCornerBackdropClick(event) {
+        function closeAllCornerPopups() {
             const backdrop = document.getElementById('corner-popup-backdrop');
-            if (event.target === backdrop) {
+            const cornerBtn = document.getElementById('header-orange-corner');
+            if (cornerPopupSequenceTimeout) {
+                clearTimeout(cornerPopupSequenceTimeout);
+                cornerPopupSequenceTimeout = null;
+            }
+            cornerPopupStep = 0;
+
+            if (backdrop) {
+                backdrop.classList.remove('active');
+                backdrop.classList.add('retracting');
+                setTimeout(() => {
+                    backdrop.classList.remove('retracting');
+                }, 950);
+            }
+            if (cornerBtn) {
+                setTimeout(() => {
+                    cornerBtn.classList.remove('corner-expanded');
+                }, 400);
+            }
+        }
+
+        function handleCornerBackdropClick(e) {
+            if (e && e.target && e.target.id === 'corner-popup-backdrop') {
                 dismissCurrentCornerPopup();
             }
         }
 
-        function closeAllCornerPopups() {
-            clearCornerPopupTimers();
-            currentCornerStep = 0;
-            const backdrop = document.getElementById('corner-popup-backdrop');
-            const cornerBtn = document.getElementById('header-orange-corner');
-            if (!backdrop) return;
-
-            backdrop.classList.add('retracting');
-            backdrop.classList.remove('active');
-
-            setTimeout(() => {
-                backdrop.classList.remove('retracting');
-                if (cornerBtn) cornerBtn.classList.remove('corner-expanded');
-            }, 950);
-
-            try {
-                sessionStorage.setItem('stab_corner_intro_seen', '1');
-            } catch (_) {}
-        }
-
-        function startCornerWelcomeSequence(forceReplay = false) {
-            clearCornerPopupTimers();
-            let alreadySeen = false;
-            try {
-                alreadySeen = sessionStorage.getItem('stab_corner_intro_seen') === '1';
-            } catch (_) {}
-
-            if (alreadySeen && !forceReplay) return;
-
-            // 1. Déploiement du message de bienvenue depuis le coin orange en haut à droite
-            const tStart = setTimeout(() => {
-                showCornerStep(1);
-
-                // 2. Passage fluide vers la Politique Qualité officielle
-                const tNext = setTimeout(() => {
-                    if (currentCornerStep === 1) {
-                        advanceToQualityPopup();
-                    }
-                }, 4800);
-                cornerPopupTimers.push(tNext);
-            }, forceReplay ? 80 : 650);
-
-            cornerPopupTimers.push(tStart);
-        }
-
         function replayCornerPopups() {
-            startCornerWelcomeSequence(true);
+            playCornerPopupsSequence(true);
         }
 
-        /* =========================================================
-           GESTION DE LA BANNIÈRE DE CONSENTEMENT AUX COOKIES
-        ========================================================== */
-        function initCookieConsent() {
-            let consent = null;
+        /* -------------------------------------------------------
+           GESTION DU CONSENTEMENT AUX COOKIES
+        -------------------------------------------------------- */
+        function initCookieBanner() {
             try {
-                consent = localStorage.getItem('stab_cookie_consent');
-            } catch (_) {}
-
-            if (!consent) {
+                const saved = localStorage.getItem('stab_cookie_consent_v1');
+                if (!saved) {
+                    setTimeout(() => {
+                        openCookieBanner();
+                    }, 1200);
+                }
+            } catch (_) {
                 setTimeout(() => {
                     openCookieBanner();
-                }, 1400);
+                }, 1200);
             }
         }
 
@@ -3107,113 +2795,119 @@
             });
         }
 
-        function closeCookieBanner() {
-            const banner = document.getElementById('cookie-consent-banner');
-            if (!banner) return;
-            banner.classList.remove('show');
-            setTimeout(() => {
-                banner.hidden = true;
-            }, 650);
-        }
-
         function toggleCookieCustomize() {
             const panel = document.getElementById('cookie-custom-panel');
             const saveBtn = document.getElementById('cookie-save-custom-btn');
-            const customBtn = document.getElementById('cookie-customize-btn');
-            if (!panel || !saveBtn || !customBtn) return;
+            const custBtn = document.getElementById('cookie-customize-btn');
+            if (!panel || !saveBtn || !custBtn) return;
 
             const isHidden = panel.classList.contains('hidden');
-            panel.classList.toggle('hidden', !isHidden);
-            saveBtn.classList.toggle('hidden', !isHidden);
-            customBtn.classList.toggle('hidden', isHidden);
+            if (isHidden) {
+                panel.classList.remove('hidden');
+                saveBtn.classList.remove('hidden');
+                custBtn.textContent = 'Masquer options';
+            } else {
+                panel.classList.add('hidden');
+                saveBtn.classList.add('hidden');
+                custBtn.textContent = 'Personnaliser';
+            }
         }
 
         function saveCookieConsent(mode) {
             const mediaChecked = document.getElementById('cookie-pref-media')?.checked ?? true;
             const analyticsChecked = document.getElementById('cookie-pref-analytics')?.checked ?? true;
 
-            const payload = {
+            const prefs = {
                 essential: true,
                 media: mode === 'accepted' ? true : (mode === 'rejected' ? false : mediaChecked),
                 analytics: mode === 'accepted' ? true : (mode === 'rejected' ? false : analyticsChecked),
-                mode,
                 updatedAt: new Date().toISOString()
             };
 
             try {
-                localStorage.setItem('stab_cookie_consent', JSON.stringify(payload));
+                localStorage.setItem('stab_cookie_consent_v1', JSON.stringify(prefs));
             } catch (_) {}
 
-            closeCookieBanner();
-            showToast('Vos préférences de confidentialité et cookies ont été enregistrées.');
+            const banner = document.getElementById('cookie-consent-banner');
+            if (banner) {
+                banner.classList.remove('show');
+                setTimeout(() => {
+                    banner.hidden = true;
+                }, 650);
+            }
+
+            if (mode === 'rejected') {
+                showToast('Vos préférences ont été enregistrées (cookies essentiels uniquement).', 'info');
+            } else {
+                showToast('Merci ! Vos préférences de confidentialité ont été enregistrées.', 'success');
+            }
         }
 
-        /* Révélation fluide des sections au défilement */
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-visible');
-                }
-            });
-        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        /* -------------------------------------------------------
+           NAVIGATION SPA & UI GLOBALE
+        -------------------------------------------------------- */
+        function showToast(msg, type = 'success') {
+            const toast = document.getElementById('toast');
+            const icon = document.getElementById('toast-icon');
+            const messageEl = document.getElementById('toast-message');
+            if (!toast || !icon || !messageEl) return;
 
-        function initSmoothReveals() {
-            document.querySelectorAll('.smooth-reveal').forEach(el => {
-                revealObserver.observe(el);
-            });
+            messageEl.textContent = msg;
+            if (type === 'error') {
+                icon.className = 'fa-solid fa-triangle-exclamation text-red-400 text-lg shrink-0';
+            } else if (type === 'info') {
+                icon.className = 'fa-solid fa-circle-info text-[#FF9B3D] text-lg shrink-0';
+            } else {
+                icon.className = 'fa-solid fa-circle-check text-[#F36F00] text-lg shrink-0';
+            }
+
+            toast.hidden = false;
+            toast.style.display = 'flex';
+            requestAnimationFrame(() => toast.classList.add('show'));
+
+            clearTimeout(toast._hideTimer);
+            toast._hideTimer = setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => {
+                    toast.style.display = 'none';
+                    toast.hidden = true;
+                }, 450);
+            }, 4500);
         }
 
-        /* Synchronisation sécurisée des cartes Google Maps */
-        function ensureMapsLoaded() {
-            ['map-iframe-lieu-utile', 'map-iframe-contact'].forEach((frameId) => {
-                const iframe = document.getElementById(frameId);
-                if (!iframe) return;
+        function ensurePageIframesLoaded(pageId) {
+            const pageEl = document.getElementById('page-' + pageId);
+            if (!pageEl) return;
+            pageEl.querySelectorAll('iframe[data-map-src]').forEach(iframe => {
                 const targetSrc = iframe.getAttribute('data-map-src');
-                if (targetSrc && iframe.getAttribute('src') !== targetSrc) {
+                if (targetSrc && (!iframe.getAttribute('src') || iframe.getAttribute('src') === 'about:blank')) {
                     iframe.setAttribute('src', targetSrc);
                 }
             });
         }
 
-        /* Navigation SPA Fluide (60fps GPU) */
-        const VALID_PAGES = new Set(['accueil', 'actualites', 'document-important', 'lieu-utile', 'autres', 'forum', 'contact']);
+        function navigateTo(pageId) {
+            const target = document.getElementById('page-' + pageId);
+            if (!target) return;
 
-        function navigateTo(pageId, updateHash = true) {
-            const targetPage = VALID_PAGES.has(pageId) ? pageId : 'accueil';
-            const pages = document.querySelectorAll('.page-content');
-            pages.forEach(p => {
-                p.classList.remove('active-page');
-                p.classList.add('hidden');
+            currentPage = pageId;
+            document.querySelectorAll('.page-content').forEach(el => {
+                el.classList.remove('active-page');
+                el.classList.add('hidden');
             });
 
-            const activePage = document.getElementById('page-' + targetPage);
-            if (activePage) {
-                activePage.classList.remove('hidden');
-                void activePage.offsetWidth;
-                activePage.classList.add('active-page');
-
-                activePage.querySelectorAll('.smooth-reveal').forEach(el => {
-                    revealObserver.observe(el);
-                });
-            }
+            target.classList.remove('hidden');
+            void target.offsetWidth;
+            target.classList.add('active-page');
+            ensurePageIframesLoaded(pageId);
 
             document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('active-link'));
-            const currentNav = document.querySelector('.nav-' + targetPage);
-            if (currentNav) currentNav.classList.add('active-link');
+            const activeNav = document.querySelector('.nav-' + pageId);
+            if (activeNav) activeNav.classList.add('active-link');
 
             document.querySelectorAll('.mobile-nav-item').forEach(item => item.classList.remove('active-mobile-link'));
-            const currentMobileNav = document.querySelector('.mobile-nav-' + targetPage);
-            if (currentMobileNav) currentMobileNav.classList.add('active-mobile-link');
-
-            if (targetPage === 'lieu-utile' || targetPage === 'contact') {
-                ensureMapsLoaded();
-            }
-
-            if (updateHash) {
-                try {
-                    history.replaceState(null, '', '#' + targetPage);
-                } catch (_) {}
-            }
+            const activeMobileNav = document.querySelector('.mobile-nav-' + pageId);
+            if (activeMobileNav) activeMobileNav.classList.add('active-mobile-link');
 
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
@@ -3221,1026 +2915,1242 @@
         function toggleMobileMenu(forceState) {
             const menu = document.getElementById('mobile-menu');
             const btn = document.getElementById('mobile-menu-btn');
-            const isHidden = menu.classList.contains('hidden');
-            const shouldOpen = typeof forceState === 'boolean' ? forceState : isHidden;
-
-            if (shouldOpen) {
-                menu.classList.remove('hidden');
-                btn.setAttribute('aria-expanded', 'true');
-                btn.setAttribute('aria-label', 'Fermer le menu de navigation');
-            } else {
-                menu.classList.add('hidden');
-                btn.setAttribute('aria-expanded', 'false');
-                btn.setAttribute('aria-label', 'Ouvrir le menu de navigation');
-            }
+            if (!menu || !btn) return;
+            const shouldOpen = typeof forceState === 'boolean' ? forceState : menu.classList.contains('hidden');
+            menu.classList.toggle('hidden', !shouldOpen);
+            btn.setAttribute('aria-expanded', String(shouldOpen));
         }
 
-        /* Notification Toast Accessible */
-        let toastTimeoutId = null;
-        function showToast(msg, isError = false) {
-            const toast = document.getElementById('toast');
-            const icon = document.getElementById('toast-icon');
-            document.getElementById('toast-message').textContent = msg;
-
-            icon.className = isError
-                ? 'fa-solid fa-circle-exclamation text-red-400 text-lg shrink-0'
-                : 'fa-solid fa-circle-check text-[#F36F00] text-lg shrink-0';
-
-            toast.hidden = false;
-            void toast.offsetWidth;
-            toast.classList.add('show');
-
-            if (toastTimeoutId) clearTimeout(toastTimeoutId);
-            toastTimeoutId = setTimeout(() => {
-                toast.classList.remove('show');
-                setTimeout(() => {
-                    if (!toast.classList.contains('show')) {
-                        toast.hidden = true;
-                    }
-                }, 460);
-            }, 4600);
-        }
-
-        /* Carrousel Héro page d'accueil */
-        let currentHeroSlide = 0;
-        setInterval(() => {
-            const slides = document.querySelectorAll('.hero-slide');
-            if (slides.length > 0) {
-                slides[currentHeroSlide].classList.remove('active');
-                currentHeroSlide = (currentHeroSlide + 1) % slides.length;
-                slides[currentHeroSlide].classList.add('active');
-            }
-        }, 6500);
-
-        /* Parallaxe Héro léger (Desktop uniquement) */
-        const heroParallaxLayer = document.getElementById('hero-parallax-layer');
-        let parallaxTicking = false;
-        window.addEventListener('scroll', () => {
-            if (!parallaxTicking) {
-                window.requestAnimationFrame(() => {
-                    const scrollY = window.scrollY;
-                    if (window.innerWidth > 768 && scrollY < 900 && heroParallaxLayer) {
-                        heroParallaxLayer.style.transform = `translate3d(0, ${scrollY * 0.22}px, 0)`;
-                    } else if (heroParallaxLayer && heroParallaxLayer.style.transform) {
-                        heroParallaxLayer.style.transform = '';
-                    }
-                    parallaxTicking = false;
+        function filterDomains(category, btnElement) {
+            if (btnElement) {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'copper-btn-bg', 'text-white');
+                    b.classList.add('bg-[#FAF7F2]', 'text-stone-700');
                 });
-                parallaxTicking = true;
+                btnElement.classList.add('active', 'copper-btn-bg', 'text-white');
+                btnElement.classList.remove('bg-[#FAF7F2]', 'text-stone-700');
             }
-        }, { passive: true });
+            document.querySelectorAll('.domain-card').forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
 
-        /* Carrousels internes des fiches gammes (Page Autres) : immédiat sans blocage */
-        const domainSlideState = {};
+        function filterImportantDocs(category, btnElement) {
+            if (btnElement) {
+                document.querySelectorAll('.doc-filter-btn').forEach(b => {
+                    b.classList.remove('active', 'copper-btn-bg', 'text-white');
+                    b.classList.add('bg-[#FAF7F2]', 'text-stone-700');
+                });
+                btnElement.classList.add('active', 'copper-btn-bg', 'text-white');
+                btnElement.classList.remove('bg-[#FAF7F2]', 'text-stone-700');
+            }
+            document.querySelectorAll('.important-doc-card').forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
         function moveDomainSlide(sliderId, step) {
             const slider = document.getElementById(sliderId);
             if (!slider) return;
-            const slides = slider.querySelectorAll('.domain-card-slide');
+            const slides = Array.from(slider.querySelectorAll('.domain-card-slide'));
             if (slides.length <= 1) return;
 
-            if (typeof domainSlideState[sliderId] !== 'number') {
-                domainSlideState[sliderId] = 0;
-            }
+            let currentIndex = slides.findIndex(s => s.classList.contains('active-slide'));
+            if (currentIndex === -1) currentIndex = 0;
 
-            const currentIndex = domainSlideState[sliderId];
             slides[currentIndex].classList.remove('active-slide');
-
             const nextIndex = (currentIndex + step + slides.length) % slides.length;
-            domainSlideState[sliderId] = nextIndex;
             slides[nextIndex].classList.add('active-slide');
         }
 
-        /* Filtrage des Domaines d'Activités */
-        function filterDomains(category, btn) {
-            document.querySelectorAll('.filter-btn').forEach(b => {
-                b.classList.remove('active', 'copper-btn-bg', 'text-white', 'shadow-md');
-                b.classList.add('bg-[#FAF7F2]', 'text-stone-700');
-            });
-            if (btn) {
-                btn.classList.add('active', 'copper-btn-bg', 'text-white', 'shadow-md');
-                btn.classList.remove('bg-[#FAF7F2]', 'text-stone-700');
-            }
-
-            const cards = document.querySelectorAll('.domain-card');
-            cards.forEach(card => {
-                if (category === 'all' || card.classList.contains(category)) {
-                    card.style.display = 'flex';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        }
-
-        /* Filtrage des Attestations & Certifications (Page Document Important) */
-        function filterImportantDocs(category, btn) {
-            document.querySelectorAll('.doc-filter-btn').forEach(b => {
-                b.classList.remove('active', 'copper-btn-bg', 'text-white', 'shadow-md');
-                b.classList.add('bg-[#FAF7F2]', 'text-stone-700');
-            });
-            if (btn) {
-                btn.classList.add('active', 'copper-btn-bg', 'text-white', 'shadow-md');
-                btn.classList.remove('bg-[#FAF7F2]', 'text-stone-700');
-            }
-
-            const cards = document.querySelectorAll('.important-doc-card');
-            cards.forEach(card => {
-                if (category === 'all' || card.classList.contains(category)) {
-                    card.style.display = 'flex';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        }
-
-        /* Lightbox Galerie Trophées & Documents Officiels */
         function openAwardLightbox(cardElement) {
             const img = cardElement.querySelector('img');
             const titleEl = cardElement.querySelector('h5');
             const descEl = cardElement.querySelector('p');
-            if (!img) return;
+            const lightbox = document.getElementById('award-lightbox');
+            if (!img || !lightbox) return;
 
+            lastFocusedElement = document.activeElement;
             document.getElementById('lightbox-img').src = img.currentSrc || img.src;
             document.getElementById('lightbox-img').alt = img.alt || 'Document officiel S.T.A.B. SARL';
-            document.getElementById('lightbox-title').textContent = titleEl ? titleEl.textContent : '';
+            document.getElementById('lightbox-title').textContent = titleEl ? titleEl.textContent : 'Distinction S.T.A.B. SARL';
             document.getElementById('lightbox-desc').textContent = descEl ? descEl.textContent : '';
 
-            openAccessibleModal('award-lightbox', 'lightbox-close-btn');
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            document.getElementById('lightbox-close-btn').focus();
         }
 
         function closeAwardLightbox(event, forceClose = false) {
             const lightbox = document.getElementById('award-lightbox');
             if (!lightbox) return;
-            if (forceClose || (event && event.target === lightbox)) {
-                closeAccessibleModal('award-lightbox');
+            if (forceClose || event.target === lightbox) {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+                if (lastFocusedElement) lastFocusedElement.focus();
             }
         }
 
-        /* =========================================================
-           MODALE ADMINISTRATION : AUTHENTIFICATION, CRUD ACTUALITÉS, MODÉRATION FORUM & CONTACTS
-        ========================================================== */
-        window.updateAdminUIState = function () {
-            const service = window.STAB_DB_SERVICE;
-            const unconfiguredPanel = document.getElementById('admin-unconfigured-panel');
-            const loginForm = document.getElementById('admin-login-form');
-            const publishSection = document.getElementById('admin-publish-section');
-            const sessionBadge = document.getElementById('admin-session-badge');
-            const sessionEmail = document.getElementById('admin-session-email');
-            const forumBackendAlert = document.getElementById('forum-backend-alert');
-            const forumSubmitBtn = document.getElementById('forum-submit-btn');
+        function openFacebookPopup() {
+            const modal = document.getElementById('facebook-popup-modal');
+            const wrapper = document.getElementById('facebook-embed-wrapper');
+            if (!modal || !wrapper) return;
 
-            if (!service || !service.configured) {
-                unconfiguredPanel.classList.remove('hidden');
-                loginForm.classList.add('hidden');
-                publishSection.classList.add('hidden');
-                sessionBadge.classList.add('hidden');
-                if (forumBackendAlert) forumBackendAlert.classList.remove('hidden');
-                if (forumSubmitBtn) forumSubmitBtn.disabled = true;
-                return;
+            lastFocusedElement = document.activeElement;
+            if (!wrapper.querySelector('iframe')) {
+                const containerWidth = Math.min(480, Math.max(280, Math.floor(window.innerWidth - 64)));
+                const containerHeight = window.innerWidth >= 640 ? 340 : 280;
+                const fbPageUrl = encodeURIComponent('https://www.facebook.com/profile.php?id=61574785665345');
+                const iframe = document.createElement('iframe');
+                iframe.src = `https://www.facebook.com/plugins/page.php?href=${fbPageUrl}&tabs=timeline&width=${containerWidth}&height=${containerHeight}&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false`;
+                iframe.title = 'Page Facebook officielle S.T.A.B. SARL';
+                iframe.width = String(containerWidth);
+                iframe.height = String(containerHeight);
+                iframe.className = 'w-full h-full border-0 block';
+                iframe.setAttribute('scrolling', 'no');
+                iframe.setAttribute('frameborder', '0');
+                iframe.setAttribute('allowfullscreen', 'true');
+                iframe.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share');
+                wrapper.appendChild(iframe);
             }
 
-            unconfiguredPanel.classList.add('hidden');
-            if (forumBackendAlert) forumBackendAlert.classList.add('hidden');
-            if (forumSubmitBtn) forumSubmitBtn.disabled = false;
-
-            if (service.isAdmin && service.user) {
-                loginForm.classList.add('hidden');
-                publishSection.classList.remove('hidden');
-                sessionBadge.classList.remove('hidden');
-                sessionEmail.textContent = service.user.email || 'Administrateur';
-            } else {
-                loginForm.classList.remove('hidden');
-                publishSection.classList.add('hidden');
-                sessionBadge.classList.add('hidden');
-            }
-        };
-
-        function switchAdminTab(tabName) {
-            const tabs = ['news', 'forum', 'contacts'];
-            tabs.forEach((t) => {
-                const section = document.getElementById(`admin-tab-${t}`);
-                const btn = document.getElementById(`admin-tab-btn-${t}`);
-                if (!section || !btn) return;
-                if (t === tabName) {
-                    section.classList.remove('hidden');
-                    btn.classList.add('copper-btn-bg', 'text-white', 'shadow-sm');
-                    btn.classList.remove('bg-[#F4EFE6]', 'text-stone-700');
-                } else {
-                    section.classList.add('hidden');
-                    btn.classList.remove('copper-btn-bg', 'text-white', 'shadow-sm');
-                    btn.classList.add('bg-[#F4EFE6]', 'text-stone-700');
-                }
-            });
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.getElementById('facebook-modal-close-btn')?.focus();
         }
 
-        function openNewsAdminModal() {
-            window.updateAdminUIState();
-            const service = window.STAB_DB_SERVICE;
-            const focusId = !service || !service.configured
-                ? 'admin-modal-close-btn'
-                : (service.isAdmin ? 'news-badge' : 'admin-email');
-            openAccessibleModal('news-admin-modal', focusId);
-        }
-
-        function closeNewsAdminModal(event, forceClose = false) {
-            const modal = document.getElementById('news-admin-modal');
+        function closeFacebookPopup(event, forceClose = false) {
+            const modal = document.getElementById('facebook-popup-modal');
             if (!modal) return;
-            if (forceClose || (event && event.target === modal)) {
-                closeAccessibleModal('news-admin-modal');
+            if (forceClose || event.target === modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                if (lastFocusedElement) lastFocusedElement.focus();
             }
         }
 
-        async function handleAdminLogin(e) {
-            e.preventDefault();
-            const email = document.getElementById('admin-email').value.trim();
-            const password = document.getElementById('admin-password').value;
-            const btn = document.getElementById('admin-login-btn');
-
-            btn.disabled = true;
-            btn.textContent = 'Vérification des droits...';
-            try {
-                await window.STAB_DB_SERVICE.loginAdmin(email, password);
-                document.getElementById('admin-password').value = '';
-                showToast('Authentification administrateur validée.');
-            } catch (err) {
-                console.error(err);
-                showToast(err.message || 'Échec de l\'authentification administrateur.', true);
-            } finally {
-                btn.disabled = false;
-                btn.innerHTML = 'Se Connecter <i class="fa-solid fa-right-to-bracket ml-1.5" aria-hidden="true"></i>';
-            }
-        }
-
-        async function handleAdminLogout() {
-            try {
-                await window.STAB_DB_SERVICE.logoutAdmin();
-                cancelEditNewsItem();
-                closeNewsAdminModal(null, true);
-                showToast('Session administrateur fermée.');
-            } catch (err) {
-                showToast('Erreur lors de la déconnexion.', true);
-            }
-        }
-
-        function toggleVideoInputField() {
-            const type = document.getElementById('news-type').value;
-            const videoGroup = document.getElementById('news-video-url-group');
-            const videoInput = document.getElementById('news-video-url');
-            if (type === 'video') {
-                videoGroup.classList.remove('hidden');
-                videoInput.required = true;
-            } else {
-                videoGroup.classList.add('hidden');
-                videoInput.required = false;
-            }
-        }
-
-        /* Préparation d'une actualité pour modification */
-        window.editNewsItem = function (docId) {
-            const service = window.STAB_DB_SERVICE;
-            if (!service || !service.isAdmin) return;
-            const item = service.newsCache.find((n) => n.id === docId);
-            if (!item) return;
-
-            document.getElementById('news-edit-id').value = item.id;
-            document.getElementById('news-type').value = item.type === 'video' ? 'video' : 'article';
-            toggleVideoInputField();
-            document.getElementById('news-badge').value = item.badge || '';
-            document.getElementById('news-location').value = item.location || '';
-            document.getElementById('news-title').value = item.title || '';
-            document.getElementById('news-image-url').value = item.imageUrl || '';
-            document.getElementById('news-video-url').value = item.videoUrl || '';
-            document.getElementById('news-desc').value = item.desc || '';
-
-            document.getElementById('news-edit-banner').classList.remove('hidden');
-            document.getElementById('news-publish-btn').innerHTML = 'Enregistrer les Modifications <i class="fa-solid fa-floppy-disk ml-1.5" aria-hidden="true"></i>';
-
-            switchAdminTab('news');
-            openNewsAdminModal();
-        };
-
-        function cancelEditNewsItem() {
-            document.getElementById('news-edit-id').value = '';
-            document.getElementById('admin-news-form').reset();
-            toggleVideoInputField();
-            document.getElementById('news-edit-banner').classList.add('hidden');
-            document.getElementById('news-publish-btn').innerHTML = 'Publier sur Firestore <i class="fa-solid fa-cloud-arrow-up ml-1.5" aria-hidden="true"></i>';
-        }
-
-        async function handleSaveNewsItem(e) {
-            e.preventDefault();
-            const service = window.STAB_DB_SERVICE;
-            if (!service || !service.isAdmin) {
-                showToast('Authentification administrateur requise.', true);
+        function openVideoModal(rawVideoUrl, title, desc) {
+            const parsed = STAB_SECURITY.parseVideoSource(rawVideoUrl);
+            if (!parsed.valid) {
+                showToast(parsed.reason || 'Impossible de lire cette vidéo.', 'error');
                 return;
             }
 
-            const editId = document.getElementById('news-edit-id').value.trim();
-            const validation = STAB_SECURITY.validateNewsPayload({
-                type: document.getElementById('news-type').value,
-                badge: document.getElementById('news-badge').value,
-                location: document.getElementById('news-location').value,
-                title: document.getElementById('news-title').value,
-                imageUrl: document.getElementById('news-image-url').value,
-                videoUrl: document.getElementById('news-video-url').value,
-                desc: document.getElementById('news-desc').value
-            });
-
-            if (!validation.valid) {
-                showToast(validation.error, true);
-                return;
-            }
-
-            const publishBtn = document.getElementById('news-publish-btn');
-            publishBtn.disabled = true;
-            publishBtn.textContent = editId ? 'Enregistrement...' : 'Publication en cours...';
-
-            try {
-                await service.saveNewsItem(validation.data, editId);
-                cancelEditNewsItem();
-                closeNewsAdminModal(null, true);
-                showToast(editId ? 'Publication mise à jour sur Firestore.' : 'Publication enregistrée sur Firestore.');
-            } catch (err) {
-                console.error(err);
-                showToast('Erreur d\'enregistrement : ' + (err.message || 'Droits insuffisants'), true);
-            } finally {
-                publishBtn.disabled = false;
-                publishBtn.innerHTML = 'Publier sur Firestore <i class="fa-solid fa-cloud-arrow-up ml-1.5" aria-hidden="true"></i>';
-            }
-        }
-
-        async function handleDeleteNewsItem(docId) {
-            const service = window.STAB_DB_SERVICE;
-            if (!service || !service.isAdmin) return;
-            try {
-                await service.deleteNewsItem(docId);
-                showToast('Publication supprimée de Firestore.');
-            } catch (err) {
-                showToast('Erreur lors de la suppression.', true);
-            }
-        }
-
-        /* Rendu sécurisé via DOM API (sans innerHTML sur les données utilisateurs) */
-        function createSafeNewsCard(item, isAdmin) {
-            const article = document.createElement('article');
-            article.className = 'dynamic-news-card rounded-3xl soft-card-surface overflow-hidden flex flex-col justify-between fluid-card';
-
-            const topWrap = document.createElement('div');
-            const isVideo = item.type === 'video' && STAB_SECURITY.isValidHttpsUrl(item.videoUrl);
-
-            if (isVideo) {
-                const videoBox = document.createElement('div');
-                videoBox.className = 'aspect-video bg-stone-950 relative overflow-hidden group cursor-pointer';
-                videoBox.setAttribute('role', 'button');
-                videoBox.setAttribute('tabindex', '0');
-                videoBox.setAttribute('aria-label', `Lire la vidéo ${item.title}`);
-
-                const triggerPlay = () => openVideoModal(item.videoUrl, item.title, item.desc);
-                videoBox.addEventListener('click', triggerPlay);
-                videoBox.addEventListener('keydown', (ev) => {
-                    if (ev.key === 'Enter' || ev.key === ' ') {
-                        ev.preventDefault();
-                        triggerPlay();
-                    }
-                });
-
-                const img = document.createElement('img');
-                img.src = STAB_SECURITY.isValidHttpsUrl(item.imageUrl) ? item.imageUrl : '';
-                img.alt = item.title;
-                img.loading = 'lazy';
-                img.className = 'w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500';
-
-                const overlay = document.createElement('div');
-                overlay.className = 'absolute inset-0 bg-stone-950/40 flex items-center justify-center';
-                const playCircle = document.createElement('div');
-                playCircle.className = 'w-16 h-16 rounded-full copper-btn-bg text-white flex items-center justify-center text-xl shadow-2xl group-hover:scale-110 transition';
-                const playIcon = document.createElement('i');
-                playIcon.className = 'fa-solid fa-play ml-1';
-                playCircle.appendChild(playIcon);
-                overlay.appendChild(playCircle);
-
-                const badge = document.createElement('span');
-                badge.className = 'absolute top-3 left-3 bg-[#F36F00] text-white font-cinzel font-bold text-[10px] px-3 py-1 rounded-full uppercase';
-                badge.textContent = item.badge;
-
-                videoBox.append(img, overlay, badge);
-                topWrap.appendChild(videoBox);
-            } else {
-                const imgBox = document.createElement('div');
-                imgBox.className = 'h-52 bg-stone-900 overflow-hidden relative';
-
-                const img = document.createElement('img');
-                img.src = STAB_SECURITY.isValidHttpsUrl(item.imageUrl) ? item.imageUrl : '';
-                img.alt = item.title;
-                img.loading = 'lazy';
-                img.className = 'w-full h-full object-cover';
-
-                const badge = document.createElement('span');
-                badge.className = 'absolute top-3 left-3 bg-[#F36F00] text-white font-cinzel font-bold text-[10px] px-3 py-1 rounded-full uppercase';
-                badge.textContent = item.badge;
-
-                imgBox.append(img, badge);
-                topWrap.appendChild(imgBox);
-            }
-
-            const body = document.createElement('div');
-            body.className = 'p-6 space-y-2 bg-[#FAF7F2]';
-
-            const locSpan = document.createElement('span');
-            locSpan.className = 'text-[11px] text-[#D45B00] font-cinzel font-bold';
-            locSpan.textContent = item.location;
-
-            const h4 = document.createElement('h4');
-            h4.className = 'font-serif font-bold text-lg text-stone-900';
-            h4.textContent = item.title;
-
-            const p = document.createElement('p');
-            p.className = 'text-stone-600 text-xs font-normal leading-relaxed';
-            p.textContent = item.desc;
-
-            body.append(locSpan, h4, p);
-            topWrap.appendChild(body);
-            article.appendChild(topWrap);
-
-            const footer = document.createElement('div');
-            footer.className = 'px-6 py-4 bg-[#F4EFE6] border-t border-[#E5DEC9] flex justify-between items-center text-[11px] font-cinzel gap-2';
-
-            const statusSpan = document.createElement('span');
-            statusSpan.className = 'text-stone-500';
-            statusSpan.textContent = isVideo ? 'Reportage Vidéo' : 'Publication Officielle';
-            footer.appendChild(statusSpan);
-
-            const actionsGroup = document.createElement('div');
-            actionsGroup.className = 'flex items-center gap-3';
-
-            if (isAdmin && item.id) {
-                const editBtn = document.createElement('button');
-                editBtn.type = 'button';
-                editBtn.className = 'text-[#184E32] font-bold hover:underline';
-                editBtn.textContent = 'Modifier';
-                editBtn.addEventListener('click', () => window.editNewsItem(item.id));
-                actionsGroup.appendChild(editBtn);
-
-                const delBtn = document.createElement('button');
-                delBtn.type = 'button';
-                delBtn.className = 'text-red-700 font-bold hover:underline';
-                delBtn.textContent = 'Supprimer';
-                delBtn.addEventListener('click', () => handleDeleteNewsItem(item.id));
-                actionsGroup.appendChild(delBtn);
-            }
-
-            if (isVideo) {
-                const watchBtn = document.createElement('button');
-                watchBtn.type = 'button';
-                watchBtn.className = 'text-[#D45B00] font-bold hover:underline';
-                watchBtn.textContent = 'Regarder →';
-                watchBtn.addEventListener('click', () => openVideoModal(item.videoUrl, item.title, item.desc));
-                actionsGroup.appendChild(watchBtn);
-            } else {
-                const moreBtn = document.createElement('button');
-                moreBtn.type = 'button';
-                moreBtn.className = 'text-[#D45B00] font-bold hover:underline';
-                moreBtn.textContent = 'En savoir plus →';
-                moreBtn.addEventListener('click', () => navigateTo('contact'));
-                actionsGroup.appendChild(moreBtn);
-            }
-
-            footer.appendChild(actionsGroup);
-            article.appendChild(footer);
-            return article;
-        }
-
-        window.syncDynamicNewsList = function (items) {
-            const articlesGrid = document.getElementById('actualites-grid');
-            const videosGrid = document.getElementById('actualites-videos-grid');
-            if (!articlesGrid || !videosGrid) return;
-
-            document.querySelectorAll('.dynamic-news-card').forEach(el => el.remove());
-
-            const isAdmin = Boolean(window.STAB_DB_SERVICE && window.STAB_DB_SERVICE.isAdmin);
-            items.slice().reverse().forEach((item) => {
-                const check = STAB_SECURITY.validateNewsPayload(item);
-                if (!check.valid) return;
-                const cleanItem = { id: item.id, ...check.data };
-                const card = createSafeNewsCard(cleanItem, isAdmin);
-                if (cleanItem.type === 'video') {
-                    videosGrid.prepend(card);
-                } else {
-                    articlesGrid.prepend(card);
-                }
-            });
-        };
-
-        /* =========================================================
-           LECTEUR VIDÉO SÉCURISÉ (IFRAME YOUTUBE / VIMEO / FACEBOOK & MP4)
-        ========================================================== */
-        function openVideoModal(videoUrl, title, desc) {
-            const parsedVideo = STAB_SECURITY.parseVideoSource(videoUrl);
-            if (!parsedVideo.valid) {
-                showToast(parsedVideo.reason, true);
-                return;
-            }
-
+            const modal = document.getElementById('video-player-modal');
             const container = document.getElementById('video-player-container');
             container.replaceChildren();
 
-            if (parsedVideo.type === 'mp4') {
-                const video = document.createElement('video');
-                video.src = parsedVideo.src;
-                video.controls = true;
-                video.autoplay = true;
-                video.playsInline = true;
-                video.className = 'w-full h-full max-h-[75vh] bg-black';
-                container.appendChild(video);
+            if (parsed.type === 'mp4') {
+                const videoEl = document.createElement('video');
+                videoEl.controls = true;
+                videoEl.autoplay = true;
+                videoEl.playsInline = true;
+                videoEl.className = 'w-full h-full object-contain';
+                const sourceEl = document.createElement('source');
+                sourceEl.src = parsed.src;
+                sourceEl.type = 'video/mp4';
+                videoEl.appendChild(sourceEl);
+                container.appendChild(videoEl);
             } else {
                 const iframe = document.createElement('iframe');
-                iframe.src = parsedVideo.src;
-                iframe.title = STAB_SECURITY.sanitizeText(title, 120) || 'Lecteur vidéo';
+                iframe.src = parsed.src;
+                iframe.title = STAB_SECURITY.sanitizeText(title, 140) || 'Vidéo S.T.A.B. SARL';
                 iframe.className = 'w-full h-full border-0';
-                iframe.allow = 'autoplay; fullscreen; picture-in-picture';
+                iframe.allow = 'autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share';
                 iframe.allowFullscreen = true;
-                iframe.referrerPolicy = 'strict-origin-when-cross-origin';
                 container.appendChild(iframe);
             }
 
-            document.getElementById('video-modal-title').textContent = title || '';
-            document.getElementById('video-modal-desc').textContent = desc || '';
-            openAccessibleModal('video-player-modal', 'video-modal-close-btn');
+            lastFocusedElement = document.activeElement;
+            document.getElementById('video-modal-title').textContent = STAB_SECURITY.sanitizeText(title, 140) || 'Vidéo S.T.A.B. SARL';
+            document.getElementById('video-modal-desc').textContent = STAB_SECURITY.sanitizeText(desc, 500) || '';
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.getElementById('video-modal-close-btn').focus();
         }
 
         function closeVideoModal(event, forceClose = false) {
             const modal = document.getElementById('video-player-modal');
             if (!modal) return;
-            if (forceClose || (event && event.target === modal)) {
+            if (forceClose || event.target === modal) {
                 document.getElementById('video-player-container').replaceChildren();
-                closeAccessibleModal('video-player-modal');
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                if (lastFocusedElement) lastFocusedElement.focus();
             }
         }
 
-        /* =========================================================
-           FORUM PROFESSIONNEL : SOUMISSION SERVEUR & MODÉRATION ADMIN
-        ========================================================== */
-        function prefillForumReply(topicTitle) {
-            const titleInput = document.getElementById('forum-title');
-            const bodyInput = document.getElementById('forum-body');
-            titleInput.value = 'Réponse : ' + topicTitle;
-            bodyInput.focus();
-            showToast('Sujet sélectionné. Rédigez votre contribution.');
-        }
-
-        function createSafeForumCard(post) {
-            const article = document.createElement('article');
-            article.className = 'dynamic-forum-card p-6 rounded-3xl soft-card-surface space-y-3 border-l-4 border-l-[#184E32] fluid-card';
-
-            const header = document.createElement('div');
-            header.className = 'flex flex-wrap items-center justify-between gap-2';
-
-            const catSpan = document.createElement('span');
-            catSpan.className = 'px-3 py-1 rounded-full bg-[#EFF6F2] text-[#184E32] font-cinzel font-bold text-[10px] uppercase';
-            catSpan.textContent = post.category;
-
-            const authorSpan = document.createElement('span');
-            authorSpan.className = 'text-[11px] text-stone-500';
-            authorSpan.textContent = 'Publié par ' + post.author;
-
-            header.append(catSpan, authorSpan);
-
-            const h4 = document.createElement('h4');
-            h4.className = 'font-serif font-bold text-lg text-stone-900';
-            h4.textContent = post.title;
-
-            const p = document.createElement('p');
-            p.className = 'text-stone-600 text-xs font-normal leading-relaxed';
-            p.textContent = post.body;
-
-            const footer = document.createElement('div');
-            footer.className = 'pt-3 border-t border-[#E5DEC9] flex flex-wrap items-center justify-between gap-2 text-[11px] text-stone-500';
-
-            const statusSpan = document.createElement('span');
-            const checkIcon = document.createElement('i');
-            checkIcon.className = 'fa-solid fa-circle-check text-[#184E32] mr-1';
-            statusSpan.append(checkIcon, document.createTextNode('Contribution validée'));
-
-            const replyBtn = document.createElement('button');
-            replyBtn.type = 'button';
-            replyBtn.className = 'text-[#D45B00] font-cinzel font-bold hover:underline';
-            replyBtn.textContent = 'Réagir / Commenter →';
-            replyBtn.addEventListener('click', () => prefillForumReply(post.title));
-
-            footer.append(statusSpan, replyBtn);
-            article.append(header, h4, p, footer);
-            return article;
-        }
-
-        window.syncDynamicForumList = function (posts) {
-            const container = document.getElementById('forum-threads-container');
-            if (!container) return;
-
-            document.querySelectorAll('.dynamic-forum-card').forEach(el => el.remove());
-
-            let approvedCount = 0;
-            posts.slice().reverse().forEach((post) => {
-                const check = STAB_SECURITY.validateForumPayload(post);
-                if (!check.valid || check.data.status !== 'approved') return;
-                approvedCount += 1;
-                container.prepend(createSafeForumCard(check.data));
-            });
-
-            const total = 3 + approvedCount;
-            const countBadge = document.getElementById('forum-count-badge');
-            if (countBadge) countBadge.textContent = `${total} sujets actifs`;
-        };
-
-        /* Rendu de la file de modération dans l'espace administrateur */
-        window.renderAdminForumModeration = function (posts) {
-            const listEl = document.getElementById('admin-forum-moderation-list');
-            const countEl = document.getElementById('admin-pending-count');
-            if (!listEl) return;
-
-            const pendingPosts = posts.filter((p) => p.status === 'pending');
-            if (countEl) countEl.textContent = String(pendingPosts.length);
-
-            listEl.replaceChildren();
-            if (posts.length === 0) {
-                const empty = document.createElement('p');
-                empty.className = 'text-stone-500 italic';
-                empty.textContent = 'Aucune contribution enregistrée dans Firestore.';
-                listEl.appendChild(empty);
-                return;
-            }
-
-            posts.forEach((post) => {
-                const card = document.createElement('div');
-                card.className = 'p-4 rounded-2xl bg-[#F4EFE6] border border-[#E2D9C8] space-y-2';
-
-                const topRow = document.createElement('div');
-                topRow.className = 'flex flex-wrap items-center justify-between gap-2';
-
-                const meta = document.createElement('span');
-                meta.className = 'font-cinzel font-bold text-stone-800';
-                meta.textContent = `${post.author || 'Anonyme'} • ${post.category || 'Général'}`;
-
-                const badge = document.createElement('span');
-                const status = post.status || 'pending';
-                if (status === 'approved') {
-                    badge.className = 'px-2.5 py-0.5 rounded-full bg-[#EFF6F2] text-[#184E32] font-cinzel font-bold text-[10px] uppercase';
-                    badge.textContent = 'Approuvé';
-                } else if (status === 'rejected') {
-                    badge.className = 'px-2.5 py-0.5 rounded-full bg-red-100 text-red-800 font-cinzel font-bold text-[10px] uppercase';
-                    badge.textContent = 'Refusé';
-                } else {
-                    badge.className = 'px-2.5 py-0.5 rounded-full bg-[#FFF3E8] text-[#D45B00] font-cinzel font-bold text-[10px] uppercase';
-                    badge.textContent = 'En attente';
-                }
-                topRow.append(meta, badge);
-
-                const titleEl = document.createElement('h5');
-                titleEl.className = 'font-serif font-bold text-sm text-stone-900';
-                titleEl.textContent = post.title || '';
-
-                const bodyEl = document.createElement('p');
-                bodyEl.className = 'text-stone-600 text-xs leading-relaxed';
-                bodyEl.textContent = post.body || '';
-
-                const btnRow = document.createElement('div');
-                btnRow.className = 'flex flex-wrap items-center gap-2 pt-2 border-t border-[#E2D9C8]';
-
-                if (status !== 'approved') {
-                    const approveBtn = document.createElement('button');
-                    approveBtn.type = 'button';
-                    approveBtn.className = 'px-3 py-1.5 rounded-full bg-[#184E32] text-white font-cinzel font-bold text-[10px] uppercase hover:opacity-95';
-                    approveBtn.textContent = 'Approuver & Publier';
-                    approveBtn.addEventListener('click', async () => {
-                        try {
-                            await window.STAB_DB_SERVICE.moderateForumPost(post.id, 'approved');
-                            showToast('Contribution approuvée et publiée sur le forum.');
-                        } catch (err) {
-                            showToast(err.message || 'Erreur de modération.', true);
-                        }
-                    });
-                    btnRow.appendChild(approveBtn);
-                }
-
-                if (status !== 'rejected') {
-                    const rejectBtn = document.createElement('button');
-                    rejectBtn.type = 'button';
-                    rejectBtn.className = 'px-3 py-1.5 rounded-full bg-[#FFF3E8] text-[#D45B00] font-cinzel font-bold text-[10px] uppercase hover:opacity-90';
-                    rejectBtn.textContent = 'Refuser';
-                    rejectBtn.addEventListener('click', async () => {
-                        try {
-                            await window.STAB_DB_SERVICE.moderateForumPost(post.id, 'rejected');
-                            showToast('Contribution marquée comme refusée.');
-                        } catch (err) {
-                            showToast(err.message || 'Erreur de modération.', true);
-                        }
-                    });
-                    btnRow.appendChild(rejectBtn);
-                }
-
-                const delBtn = document.createElement('button');
-                delBtn.type = 'button';
-                delBtn.className = 'px-3 py-1.5 rounded-full bg-red-50 text-red-700 font-cinzel font-bold text-[10px] uppercase hover:bg-red-100 ml-auto';
-                delBtn.textContent = 'Supprimer';
-                delBtn.addEventListener('click', async () => {
-                    try {
-                        await window.STAB_DB_SERVICE.deleteForumPost(post.id);
-                        showToast('Contribution supprimée.');
-                    } catch (err) {
-                        showToast(err.message || 'Erreur lors de la suppression.', true);
-                    }
-                });
-                btnRow.appendChild(delBtn);
-
-                card.append(topRow, titleEl, bodyEl, btnRow);
-                listEl.appendChild(card);
-            });
-        };
-
-        /* Rendu des messages de contact reçus dans l'espace administrateur */
-        window.renderAdminContactsList = function (messages) {
-            const listEl = document.getElementById('admin-contacts-list');
-            const countEl = document.getElementById('admin-contacts-count');
-            if (!listEl) return;
-            if (countEl) countEl.textContent = String(messages.length);
-
-            listEl.replaceChildren();
-            if (messages.length === 0) {
-                const empty = document.createElement('p');
-                empty.className = 'text-stone-500 italic';
-                empty.textContent = 'Aucun message reçu via le formulaire de contact.';
-                listEl.appendChild(empty);
-                return;
-            }
-
-            messages.forEach((msg) => {
-                const card = document.createElement('div');
-                card.className = 'p-4 rounded-2xl bg-[#F4EFE6] border border-[#E2D9C8] space-y-1.5';
-
-                const header = document.createElement('div');
-                header.className = 'flex flex-wrap items-center justify-between gap-2';
-
-                const sender = document.createElement('strong');
-                sender.className = 'font-cinzel text-stone-900';
-                sender.textContent = `${msg.name || ''} (${msg.info || ''})`;
-
-                const emailStatus = document.createElement('span');
-                emailStatus.className = msg.emailSent
-                    ? 'px-2.5 py-0.5 rounded-full bg-[#EFF6F2] text-[#184E32] font-cinzel font-bold text-[10px]'
-                    : 'px-2.5 py-0.5 rounded-full bg-[#FFF3E8] text-[#D45B00] font-cinzel font-bold text-[10px]';
-                emailStatus.textContent = msg.emailSent ? 'Notifié à etabfs@yahoo.fr' : 'Enregistré Firestore';
-
-                header.append(sender, emailStatus);
-
-                const subj = document.createElement('div');
-                subj.className = 'font-serif font-bold text-sm text-[#D45B00]';
-                subj.textContent = msg.subject || '';
-
-                const body = document.createElement('p');
-                body.className = 'text-stone-700 text-xs leading-relaxed';
-                body.textContent = msg.message || '';
-
-                card.append(header, subj, body);
-                listEl.appendChild(card);
-            });
-        };
-
-        async function handleForumPost(e) {
-            e.preventDefault();
-
-            if (document.getElementById('forum-website-hp').value.trim() !== '') {
-                return;
-            }
-
-            const now = Date.now();
-            if (now - lastForumSubmitTime < 15000) {
-                showToast('Veuillez patienter quelques secondes avant de soumettre un autre message.', true);
-                return;
-            }
-
-            const service = window.STAB_DB_SERVICE;
-            if (!service || !service.ready) {
-                showToast('Service serveur non configuré. Veuillez activer Firebase Cloud Functions.', true);
-                return;
-            }
-
-            const validation = STAB_SECURITY.validateForumPayload({
-                author: document.getElementById('forum-author').value,
-                category: document.getElementById('forum-category').value,
-                title: document.getElementById('forum-title').value,
-                body: document.getElementById('forum-body').value,
-                status: 'pending'
-            });
-
-            if (!validation.valid) {
-                showToast(validation.error, true);
-                return;
-            }
-
-            const submitBtn = document.getElementById('forum-submit-btn');
-            submitBtn.disabled = true;
-            submitBtn.textContent = 'Envoi sécurisé en cours...';
-
-            try {
-                await service.submitForumPostServer(validation.data);
-                lastForumSubmitTime = Date.now();
-                document.getElementById('forum-form').reset();
-                showToast('Votre contribution a été transmise à la modération et apparaîtra après validation.');
-            } catch (err) {
-                console.error(err);
-                showToast(err.message || 'Erreur lors de la soumission du message.', true);
-            } finally {
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = 'Soumettre à la Modération <i class="fa-solid fa-paper-plane ml-1.5" aria-hidden="true"></i>';
-            }
-        }
-
-        /* =========================================================
-           CONTACT INSTITUTIONNEL : VALIDATION ACCESSIBLE & ENVOI SÉCURISÉ
-        ========================================================== */
-        let lastContactSubmitTime = 0;
-
-        function setContactFieldError(fieldId, message) {
-            const input = document.getElementById(fieldId);
-            const errorEl = document.getElementById(`${fieldId}-error`);
-            if (!input || !errorEl) return;
-
-            if (message) {
-                input.setAttribute('aria-invalid', 'true');
-                input.classList.add('border-red-600', 'bg-red-50/40');
-                errorEl.textContent = message;
-                errorEl.classList.remove('hidden');
-            } else {
-                input.removeAttribute('aria-invalid');
-                input.classList.remove('border-red-600', 'bg-red-50/40');
-                errorEl.textContent = '';
-                errorEl.classList.add('hidden');
-            }
-        }
-
-        function showContactFeedback(message, type = 'success') {
-            const box = document.getElementById('contact-feedback-box');
-            if (!box) return;
-            box.textContent = message;
-            box.hidden = false;
-            box.classList.remove('hidden', 'bg-[#EFF6F2]', 'border-[#184E32]/30', 'text-[#184E32]', 'bg-red-50', 'border-red-300', 'text-red-900', 'bg-[#FFF3E8]', 'border-[#F36F00]/30', 'text-[#D45B00]');
-
-            if (type === 'error') {
-                box.classList.add('bg-red-50', 'border-red-300', 'text-red-900');
-            } else if (type === 'info') {
-                box.classList.add('bg-[#FFF3E8]', 'border-[#F36F00]/30', 'text-[#D45B00]');
-            } else {
-                box.classList.add('bg-[#EFF6F2]', 'border-[#184E32]/30', 'text-[#184E32]');
-            }
-        }
-
-        async function handleInstitutionalContact(e) {
-            e.preventDefault();
-            if (document.getElementById('contact-company-hp').value.trim() !== '') {
-                return;
-            }
-
-            const nameVal = document.getElementById('contact-name').value.trim();
-            const infoVal = document.getElementById('contact-info').value.trim();
-            const subjectVal = document.getElementById('contact-subject').value.trim();
-            const messageVal = document.getElementById('contact-message').value.trim();
-
-            setContactFieldError('contact-name', '');
-            setContactFieldError('contact-info', '');
-            setContactFieldError('contact-subject', '');
-            setContactFieldError('contact-message', '');
-
-            let firstInvalidField = null;
-            if (nameVal.length < 2) {
-                setContactFieldError('contact-name', 'Veuillez indiquer votre nom complet ou le nom de votre société (2 caractères minimum).');
-                firstInvalidField = firstInvalidField || 'contact-name';
-            }
-            if (infoVal.length < 5) {
-                setContactFieldError('contact-info', 'Veuillez saisir un numéro de téléphone valide ou une adresse e-mail.');
-                firstInvalidField = firstInvalidField || 'contact-info';
-            }
-            if (subjectVal.length < 3) {
-                setContactFieldError('contact-subject', 'Veuillez préciser l’objet de votre demande (3 caractères minimum).');
-                firstInvalidField = firstInvalidField || 'contact-subject';
-            }
-            if (messageVal.length < 10) {
-                setContactFieldError('contact-message', 'Veuillez détailler votre message (10 caractères minimum).');
-                firstInvalidField = firstInvalidField || 'contact-message';
-            }
-
-            if (firstInvalidField) {
-                showContactFeedback('Certains champs obligatoires sont incomplets. Veuillez corriger les informations indiquées ci-dessous.', 'error');
-                document.getElementById(firstInvalidField).focus();
-                return;
-            }
-
-            const now = Date.now();
-            if (now - lastContactSubmitTime < 15000) {
-                showContactFeedback('Votre demande précédente vient d’être transmise. Merci de patienter 15 secondes avant un nouvel envoi.', 'info');
-                return;
-            }
-
-            const validation = STAB_SECURITY.validateContactPayload({
-                name: nameVal,
-                info: infoVal,
-                subject: subjectVal,
-                message: messageVal
-            });
-
-            if (!validation.valid) {
-                showContactFeedback(validation.error, 'error');
-                return;
-            }
-
-            const btn = document.getElementById('contact-submit-btn');
-            const label = document.getElementById('contact-submit-label');
-            const icon = document.getElementById('contact-submit-icon');
-            btn.disabled = true;
-            btn.setAttribute('aria-busy', 'true');
-            label.textContent = 'Transmission en cours...';
-            icon.className = 'fa-solid fa-spinner fa-spin';
-
-            const service = window.STAB_DB_SERVICE;
-            if (!service || !service.ready) {
-                lastContactSubmitTime = Date.now();
-                const mailtoSubject = encodeURIComponent(`[Portail S.T.A.B. SARL] ${validation.data.subject}`);
-                const mailtoBody = encodeURIComponent(
-                    `Nom / Société : ${validation.data.name}\nCoordonnées : ${validation.data.info}\n\nMessage :\n${validation.data.message}`
-                );
-                showContactFeedback(
-                    'Votre messagerie électronique va s’ouvrir pour transmettre directement votre correspondance à la Direction (etabfs@yahoo.fr).',
-                    'info'
-                );
-                showToast('Ouverture de votre messagerie vers etabfs@yahoo.fr.');
-                window.location.href = `mailto:etabfs@yahoo.fr?subject=${mailtoSubject}&body=${mailtoBody}`;
-                btn.disabled = false;
-                btn.removeAttribute('aria-busy');
-                label.textContent = 'Envoyer le Message';
-                icon.className = 'fa-solid fa-paper-plane';
-                return;
-            }
-
-            try {
-                await service.submitContactServer(validation.data);
-                lastContactSubmitTime = Date.now();
-                document.getElementById('contact-form').reset();
-                showContactFeedback(
-                    'Votre message a bien été enregistré et transmis par courrier électronique à la Direction S.T.A.B. SARL (etabfs@yahoo.fr). Nous vous répondrons dans les meilleurs délais.',
-                    'success'
-                );
-                showToast('Message transmis avec succès à la Direction S.T.A.B. SARL.');
-            } catch (err) {
-                console.error(err);
-                showContactFeedback(
-                    err.message || 'Une erreur technique est survenue lors de l’envoi. Vous pouvez également nous écrire directement à etabfs@yahoo.fr.',
-                    'error'
-                );
-                showToast(err.message || 'Erreur lors de la transmission du message.', true);
-            } finally {
-                btn.disabled = false;
-                btn.removeAttribute('aria-busy');
-                label.textContent = 'Envoyer le Message';
-                icon.className = 'fa-solid fa-paper-plane';
-            }
-        }
-
-        /* =========================================================
-           LECTURE VIDÉO INTÉGRÉE AU SURVOL (HOVER) SUR ACTUALITÉS
-        ========================================================== */
         function startHoverVideo(container) {
             if (!container || container.dataset.playing === 'true') return;
             const vimeoId = container.dataset.vimeoId;
-            if (!vimeoId) return;
-
-            const hash = container.dataset.vimeoHash ? `h=${encodeURIComponent(container.dataset.vimeoHash)}&` : '';
-            const extraParams = container.dataset.vimeoParams || 'badge=0&autopause=0&player_id=0&app_id=58479';
-            const title = container.dataset.videoTitle || 'Vidéo S.T.A.B. SARL';
-
-            if (!container.dataset.posterHtml) {
-                container.dataset.posterHtml = container.innerHTML;
-            }
+            if (!/^\d{5,15}$/.test(vimeoId || '')) return;
 
             container.dataset.playing = 'true';
-            container.innerHTML = `<iframe src="https://player.vimeo.com/video/${encodeURIComponent(vimeoId)}?${hash}autoplay=1&muted=0&${extraParams}" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="${title.replace(/"/g, '&quot;')}"></iframe>`;
+            container.dataset.savedMarkup = container.innerHTML;
+
+            const vimeoHash = container.dataset.vimeoHash;
+            const vimeoParams = container.dataset.vimeoParams;
+            const title = STAB_SECURITY.sanitizeText(container.dataset.videoTitle || 'Vidéo S.T.A.B. SARL', 140);
+
+            let query = 'autoplay=1&muted=1&autopause=0';
+            if (vimeoParams) {
+                query = `${vimeoParams}&autoplay=1&muted=1`;
+            } else if (/^[a-zA-Z0-9]{6,20}$/.test(vimeoHash || '')) {
+                query = `h=${vimeoHash}&autoplay=1&muted=1&autopause=0`;
+            }
+
+            container.replaceChildren();
+            const iframe = document.createElement('iframe');
+            iframe.src = `https://player.vimeo.com/video/${vimeoId}?${query}`;
+            iframe.title = title;
+            iframe.className = 'w-full h-full border-0';
+            iframe.allow = 'autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share';
+            iframe.allowFullscreen = true;
+            container.appendChild(iframe);
         }
 
         function stopHoverVideo(container) {
             if (!container || container.dataset.playing !== 'true') return;
             container.dataset.playing = 'false';
-            if (container.dataset.posterHtml) {
-                container.innerHTML = container.dataset.posterHtml;
+            if (container.dataset.savedMarkup) {
+                container.innerHTML = container.dataset.savedMarkup;
             }
         }
 
-        /* Initialisation au chargement */
-        document.addEventListener('DOMContentLoaded', () => {
-            initSmoothReveals();
-            ensureMapsLoaded();
-            const hashPage = window.location.hash ? window.location.hash.replace('#', '') : '';
-            navigateTo(VALID_PAGES.has(hashPage) ? hashPage : 'accueil', false);
-
-            // Démarrage de la séquence pop-up du coin orange et de la bannière cookies
-            startCornerWelcomeSequence(false);
-            initCookieConsent();
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeAllCornerPopups();
+                closeAwardLightbox(e, true);
+                closeVideoModal(e, true);
+                closeNewsAdminModal(e, true);
+                closeFacebookPopup(e, true);
+            }
         });
+
+        function prefillForumReply(topicTitle) {
+            const titleInput = document.getElementById('forum-title');
+            const bodyInput = document.getElementById('forum-body');
+            if (!titleInput || !bodyInput) return;
+            titleInput.value = 'Réponse : ' + topicTitle;
+            bodyInput.focus();
+            showToast('Le sujet a été pré-rempli dans le formulaire à droite.', 'info');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            navigateTo('accueil');
+
+            setTimeout(() => {
+                playCornerPopupsSequence(false);
+            }, 650);
+
+            initCookieBanner();
+
+            const slides = document.querySelectorAll('.hero-slide');
+            if (slides.length > 0) {
+                let currentSlide = 0;
+                setInterval(() => {
+                    slides[currentSlide].classList.remove('active');
+                    currentSlide = (currentSlide + 1) % slides.length;
+                    slides[currentSlide].classList.add('active');
+                }, 4800);
+            }
+
+            if ('IntersectionObserver' in window) {
+                const revealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+                document.querySelectorAll('.smooth-reveal').forEach(section => revealObserver.observe(section));
+            } else {
+                document.querySelectorAll('.smooth-reveal').forEach(section => section.classList.add('is-visible'));
+            }
+        });
+    </script>
+
+    <!-- =========================================================
+         COUCHE SERVEUR FIREBASE (AUTH, FIRESTORE, CLOUD FUNCTIONS)
+    ========================================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import {
+            getAuth,
+            onAuthStateChanged,
+            signInWithEmailAndPassword,
+            signOut
+        } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+        import {
+            getFirestore,
+            collection,
+            query,
+            where,
+            orderBy,
+            limit,
+            onSnapshot
+        } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+        import {
+            getFunctions,
+            httpsCallable
+        } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-functions.js";
+
+        const firebaseConfig = window.STAB_FIREBASE_CONFIG || null;
+        const isFirebaseConfigured = Boolean(
+            firebaseConfig &&
+            typeof firebaseConfig.apiKey === 'string' &&
+            firebaseConfig.apiKey.trim() !== '' &&
+            firebaseConfig.apiKey !== 'YOUR_FIREBASE_API_KEY' &&
+            typeof firebaseConfig.projectId === 'string' &&
+            firebaseConfig.projectId.trim() !== ''
+        );
+
+        let app = null;
+        let auth = null;
+        let db = null;
+        let functions = null;
+        let isVerifiedAdmin = false;
+        let cachedNewsItems = [];
+        let unsubAdminPendingForum = null;
+        let unsubAdminContacts = null;
+
+        function setBackendAlertVisibility(showAlert) {
+            const forumAlert = document.getElementById('forum-backend-alert');
+            if (forumAlert) forumAlert.classList.toggle('hidden', !showAlert);
+        }
+
+        function renderNewsCardNode(item) {
+            const article = document.createElement('article');
+            article.className = 'rounded-3xl soft-card-surface overflow-hidden flex flex-col justify-between fluid-card';
+            article.dataset.docId = item.id;
+
+            const topDiv = document.createElement('div');
+            const imgWrap = document.createElement('div');
+            imgWrap.className = 'h-52 bg-stone-900 overflow-hidden relative';
+
+            const img = document.createElement('img');
+            img.src = item.imageUrl;
+            img.alt = item.title;
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            img.className = 'w-full h-full object-cover';
+            imgWrap.appendChild(img);
+
+            const badge = document.createElement('span');
+            badge.className = 'absolute top-3 left-3 bg-[#184E32] text-white font-cinzel font-bold text-[10px] px-3 py-1 rounded-full uppercase';
+            badge.textContent = item.badge || 'Actualité';
+            imgWrap.appendChild(badge);
+            topDiv.appendChild(imgWrap);
+
+            const bodyDiv = document.createElement('div');
+            bodyDiv.className = 'p-6 space-y-2 bg-[#FAF7F2]';
+
+            const locSpan = document.createElement('span');
+            locSpan.className = 'text-[11px] text-[#D45B00] font-cinzel font-bold block';
+            locSpan.textContent = item.location || '';
+
+            const h4 = document.createElement('h4');
+            h4.className = 'font-serif font-bold text-lg text-stone-900';
+            h4.textContent = item.title || '';
+
+            const p = document.createElement('p');
+            p.className = 'text-stone-600 text-xs font-normal leading-relaxed';
+            p.textContent = item.description || '';
+
+            bodyDiv.append(locSpan, h4, p);
+            topDiv.appendChild(bodyDiv);
+
+            const footerDiv = document.createElement('div');
+            footerDiv.className = 'px-6 py-4 bg-[#F4EFE6] border-t border-[#E5DEC9] flex flex-wrap justify-between items-center gap-2 text-[11px] font-cinzel';
+
+            const sourceSpan = document.createElement('span');
+            sourceSpan.className = 'text-stone-500';
+            sourceSpan.textContent = 'Publication Officielle';
+            footerDiv.appendChild(sourceSpan);
+
+            const actionsGroup = document.createElement('div');
+            actionsGroup.className = 'flex items-center gap-3';
+
+            if (isVerifiedAdmin) {
+                const editBtn = document.createElement('button');
+                editBtn.type = 'button';
+                editBtn.className = 'text-[#184E32] font-bold hover:underline';
+                editBtn.innerHTML = '<i class="fa-solid fa-pen-to-square mr-1"></i>Modifier';
+                editBtn.addEventListener('click', () => window.startEditNewsItem(item));
+                actionsGroup.appendChild(editBtn);
+
+                const delBtn = document.createElement('button');
+                delBtn.type = 'button';
+                delBtn.className = 'text-red-700 font-bold hover:underline';
+                delBtn.innerHTML = '<i class="fa-solid fa-trash-can mr-1"></i>Supprimer';
+                delBtn.addEventListener('click', () => handleDeleteNewsItem(item.id));
+                actionsGroup.appendChild(delBtn);
+            }
+
+            const contactBtn = document.createElement('button');
+            contactBtn.type = 'button';
+            contactBtn.className = 'text-[#D45B00] font-bold hover:underline';
+            contactBtn.textContent = 'En savoir plus →';
+            contactBtn.addEventListener('click', () => window.navigateTo('contact'));
+            actionsGroup.appendChild(contactBtn);
+
+            footerDiv.appendChild(actionsGroup);
+            article.append(topDiv, footerDiv);
+            return article;
+        }
+
+        function renderVideoCardNode(item) {
+            const article = document.createElement('article');
+            article.className = 'rounded-3xl soft-card-surface overflow-hidden flex flex-col justify-between fluid-card';
+            article.dataset.docId = item.id;
+
+            const topDiv = document.createElement('div');
+            const mediaBox = document.createElement('div');
+            mediaBox.className = 'aspect-video bg-stone-950 relative overflow-hidden group cursor-pointer';
+            mediaBox.setAttribute('role', 'button');
+            mediaBox.setAttribute('tabindex', '0');
+            mediaBox.setAttribute('aria-label', 'Lire la vidéo ' + (item.title || ''));
+            mediaBox.addEventListener('click', () => window.openVideoModal(item.videoUrl, item.title, item.description));
+            mediaBox.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    window.openVideoModal(item.videoUrl, item.title, item.description);
+                }
+            });
+
+            const img = document.createElement('img');
+            img.src = item.imageUrl;
+            img.alt = item.title;
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            img.className = 'w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500';
+
+            const overlay = document.createElement('div');
+            overlay.className = 'absolute inset-0 bg-stone-950/40 flex items-center justify-center';
+            const playCircle = document.createElement('div');
+            playCircle.className = 'w-16 h-16 rounded-full copper-btn-bg text-white flex items-center justify-center text-xl shadow-2xl group-hover:scale-110 transition';
+            playCircle.innerHTML = '<i class="fa-solid fa-play ml-1" aria-hidden="true"></i>';
+            overlay.appendChild(playCircle);
+
+            const badge = document.createElement('span');
+            badge.className = 'absolute top-3 left-3 bg-[#F36F00] text-white font-cinzel font-bold text-[10px] px-3 py-1 rounded-full uppercase';
+            badge.innerHTML = '<i class="fa-solid fa-video mr-1" aria-hidden="true"></i> ';
+            badge.appendChild(document.createTextNode(item.badge || 'Vidéo'));
+
+            mediaBox.append(img, overlay, badge);
+            topDiv.appendChild(mediaBox);
+
+            const bodyDiv = document.createElement('div');
+            bodyDiv.className = 'p-6 space-y-2 bg-[#FAF7F2]';
+
+            const locSpan = document.createElement('span');
+            locSpan.className = 'text-[11px] text-[#D45B00] font-cinzel font-bold block';
+            locSpan.textContent = item.location || '';
+
+            const h4 = document.createElement('h4');
+            h4.className = 'font-serif font-bold text-lg text-stone-900';
+            h4.textContent = item.title || '';
+
+            const p = document.createElement('p');
+            p.className = 'text-stone-600 text-xs font-normal leading-relaxed';
+            p.textContent = item.description || '';
+
+            bodyDiv.append(locSpan, h4, p);
+            topDiv.appendChild(bodyDiv);
+
+            const footerDiv = document.createElement('div');
+            footerDiv.className = 'px-6 py-4 bg-[#F4EFE6] border-t border-[#E5DEC9] flex flex-wrap justify-between items-center gap-2 text-[11px] font-cinzel';
+
+            const playBtn = document.createElement('button');
+            playBtn.type = 'button';
+            playBtn.className = 'text-[#D45B00] font-bold hover:underline';
+            playBtn.textContent = 'Regarder la vidéo →';
+            playBtn.addEventListener('click', () => window.openVideoModal(item.videoUrl, item.title, item.description));
+            footerDiv.appendChild(playBtn);
+
+            if (isVerifiedAdmin) {
+                const adminActions = document.createElement('div');
+                adminActions.className = 'flex items-center gap-3';
+
+                const editBtn = document.createElement('button');
+                editBtn.type = 'button';
+                editBtn.className = 'text-[#184E32] font-bold hover:underline';
+                editBtn.innerHTML = '<i class="fa-solid fa-pen-to-square mr-1"></i>Modifier';
+                editBtn.addEventListener('click', () => window.startEditNewsItem(item));
+                adminActions.appendChild(editBtn);
+
+                const delBtn = document.createElement('button');
+                delBtn.type = 'button';
+                delBtn.className = 'text-red-700 font-bold hover:underline';
+                delBtn.innerHTML = '<i class="fa-solid fa-trash-can mr-1"></i>Supprimer';
+                delBtn.addEventListener('click', () => handleDeleteNewsItem(item.id));
+                adminActions.appendChild(delBtn);
+
+                footerDiv.appendChild(adminActions);
+            }
+
+            article.append(topDiv, footerDiv);
+            return article;
+        }
+
+        function refreshDynamicNewsGrids() {
+            const videosGrid = document.getElementById('actualites-videos-grid');
+            const articlesGrid = document.getElementById('actualites-grid');
+            if (!videosGrid || !articlesGrid) return;
+
+            videosGrid.querySelectorAll('[data-doc-id]').forEach(el => el.remove());
+            articlesGrid.querySelectorAll('[data-doc-id]').forEach(el => el.remove());
+
+            cachedNewsItems.forEach(item => {
+                if (item.type === 'video') {
+                    videosGrid.prepend(renderVideoCardNode(item));
+                } else {
+                    articlesGrid.prepend(renderNewsCardNode(item));
+                }
+            });
+        }
+
+        function renderForumThreadNode(thread) {
+            const article = document.createElement('article');
+            article.className = 'p-6 rounded-3xl soft-card-surface space-y-3 fluid-card';
+            article.dataset.threadId = thread.id;
+
+            const topRow = document.createElement('div');
+            topRow.className = 'flex flex-wrap items-center justify-between gap-2';
+
+            const catBadge = document.createElement('span');
+            catBadge.className = 'px-3 py-1 rounded-full bg-[#FFF3E8] text-[#D45B00] font-cinzel font-bold text-[10px] uppercase';
+            catBadge.textContent = thread.category || 'Discussion';
+
+            const authorSpan = document.createElement('span');
+            authorSpan.className = 'text-[11px] text-stone-500';
+            authorSpan.textContent = 'Publié par ' + (thread.author || 'Participant');
+
+            topRow.append(catBadge, authorSpan);
+
+            const h4 = document.createElement('h4');
+            h4.className = 'font-serif font-bold text-lg text-stone-900';
+            h4.textContent = thread.title || '';
+
+            const p = document.createElement('p');
+            p.className = 'text-stone-600 text-xs font-normal leading-relaxed';
+            p.textContent = thread.body || '';
+
+            const bottomRow = document.createElement('div');
+            bottomRow.className = 'pt-3 border-t border-[#E5DEC9] flex flex-wrap items-center justify-between gap-2 text-[11px] text-stone-500';
+
+            const statusSpan = document.createElement('span');
+            statusSpan.innerHTML = '<i class="fa-solid fa-circle-check text-[#184E32] mr-1" aria-hidden="true"></i> Sujet approuvé par la Direction';
+
+            const rightActions = document.createElement('div');
+            rightActions.className = 'flex items-center gap-3';
+
+            if (isVerifiedAdmin) {
+                const delBtn = document.createElement('button');
+                delBtn.type = 'button';
+                delBtn.className = 'text-red-700 font-cinzel font-bold hover:underline';
+                delBtn.innerHTML = '<i class="fa-solid fa-trash-can mr-1"></i>Retirer';
+                delBtn.addEventListener('click', () => handleModerateForumPost(thread.id, 'delete'));
+                rightActions.appendChild(delBtn);
+            }
+
+            const replyBtn = document.createElement('button');
+            replyBtn.type = 'button';
+            replyBtn.className = 'text-[#D45B00] font-cinzel font-bold hover:underline';
+            replyBtn.textContent = 'Réagir / Commenter →';
+            replyBtn.addEventListener('click', () => window.prefillForumReply(thread.title || ''));
+            rightActions.appendChild(replyBtn);
+
+            bottomRow.append(statusSpan, rightActions);
+            article.append(topRow, h4, p, bottomRow);
+            return article;
+        }
+
+        function subscribeToPublicData() {
+            if (!db) return;
+
+            const newsQuery = query(
+                collection(db, 'actualites'),
+                orderBy('createdAt', 'desc'),
+                limit(30)
+            );
+
+            onSnapshot(newsQuery, (snapshot) => {
+                cachedNewsItems = snapshot.docs.map(docSnap => ({
+                    id: docSnap.id,
+                    ...docSnap.data()
+                }));
+                refreshDynamicNewsGrids();
+            }, (err) => {
+                console.error('Erreur lecture actualités Firestore :', err);
+            });
+
+            const forumQuery = query(
+                collection(db, 'forum_posts'),
+                where('status', '==', 'approved'),
+                orderBy('createdAt', 'desc'),
+                limit(40)
+            );
+
+            onSnapshot(forumQuery, (snapshot) => {
+                const container = document.getElementById('forum-threads-container');
+                const badge = document.getElementById('forum-count-badge');
+                if (!container) return;
+
+                container.querySelectorAll('[data-thread-id]').forEach(el => el.remove());
+
+                snapshot.docs.forEach(docSnap => {
+                    const threadData = { id: docSnap.id, ...docSnap.data() };
+                    container.prepend(renderForumThreadNode(threadData));
+                });
+
+                const totalCount = 3 + snapshot.size;
+                if (badge) badge.textContent = `${totalCount} sujets actifs`;
+            }, (err) => {
+                console.error('Erreur lecture forum Firestore :', err);
+            });
+        }
+
+        function subscribeToAdminModeration() {
+            if (!db || !isVerifiedAdmin) return;
+
+            if (unsubAdminPendingForum) unsubAdminPendingForum();
+            if (unsubAdminContacts) unsubAdminContacts();
+
+            const pendingQuery = query(
+                collection(db, 'forum_posts'),
+                where('status', '==', 'pending'),
+                orderBy('createdAt', 'desc'),
+                limit(50)
+            );
+
+            unsubAdminPendingForum = onSnapshot(pendingQuery, (snapshot) => {
+                const listEl = document.getElementById('admin-forum-moderation-list');
+                const countEl = document.getElementById('admin-pending-count');
+                if (countEl) countEl.textContent = String(snapshot.size);
+                if (!listEl) return;
+
+                listEl.replaceChildren();
+                if (snapshot.empty) {
+                    const emptyP = document.createElement('p');
+                    emptyP.className = 'text-stone-500 italic p-4 bg-[#F4EFE6] rounded-xl text-center';
+                    emptyP.textContent = 'Aucune contribution en attente de modération.';
+                    listEl.appendChild(emptyP);
+                    return;
+                }
+
+                snapshot.docs.forEach(docSnap => {
+                    const item = docSnap.data();
+                    const card = document.createElement('div');
+                    card.className = 'p-4 rounded-2xl bg-[#F4EFE6] border border-[#D6CBBB] space-y-2';
+
+                    const head = document.createElement('div');
+                    head.className = 'flex items-center justify-between gap-2';
+                    const cat = document.createElement('span');
+                    cat.className = 'px-2.5 py-0.5 rounded-full bg-[#FFF3E8] text-[#D45B00] font-cinzel font-bold text-[10px]';
+                    cat.textContent = item.category || 'Forum';
+                    const author = document.createElement('span');
+                    author.className = 'text-[11px] font-semibold text-stone-700';
+                    author.textContent = item.author || 'Anonyme';
+                    head.append(cat, author);
+
+                    const title = document.createElement('h5');
+                    title.className = 'font-serif font-bold text-sm text-stone-900';
+                    title.textContent = item.title || '';
+
+                    const body = document.createElement('p');
+                    body.className = 'text-stone-600 text-xs leading-relaxed';
+                    body.textContent = item.body || '';
+
+                    const btnRow = document.createElement('div');
+                    btnRow.className = 'flex items-center justify-end gap-2 pt-2 border-t border-[#E2D9C8]';
+
+                    const rejectBtn = document.createElement('button');
+                    rejectBtn.type = 'button';
+                    rejectBtn.className = 'px-3.5 py-1.5 rounded-full bg-red-100 hover:bg-red-200 text-red-800 font-cinzel font-bold text-[10px] uppercase transition';
+                    rejectBtn.innerHTML = '<i class="fa-solid fa-xmark mr-1"></i>Refuser';
+                    rejectBtn.addEventListener('click', () => handleModerateForumPost(docSnap.id, 'reject'));
+
+                    const approveBtn = document.createElement('button');
+                    approveBtn.type = 'button';
+                    approveBtn.className = 'px-4 py-1.5 rounded-full bg-[#184E32] hover:opacity-95 text-white font-cinzel font-bold text-[10px] uppercase transition';
+                    approveBtn.innerHTML = '<i class="fa-solid fa-check mr-1"></i>Approuver &amp; Publier';
+                    approveBtn.addEventListener('click', () => handleModerateForumPost(docSnap.id, 'approve'));
+
+                    btnRow.append(rejectBtn, approveBtn);
+                    card.append(head, title, body, btnRow);
+                    listEl.appendChild(card);
+                });
+            }, (err) => {
+                console.error('Erreur chargement modération forum :', err);
+            });
+
+            const contactsQuery = query(
+                collection(db, 'contact_messages'),
+                orderBy('createdAt', 'desc'),
+                limit(50)
+            );
+
+            unsubAdminContacts = onSnapshot(contactsQuery, (snapshot) => {
+                const listEl = document.getElementById('admin-contacts-list');
+                const countEl = document.getElementById('admin-contacts-count');
+                if (countEl) countEl.textContent = String(snapshot.size);
+                if (!listEl) return;
+
+                listEl.replaceChildren();
+                if (snapshot.empty) {
+                    const emptyP = document.createElement('p');
+                    emptyP.className = 'text-stone-500 italic p-4 bg-[#F4EFE6] rounded-xl text-center';
+                    emptyP.textContent = 'Aucun message reçu pour le moment.';
+                    listEl.appendChild(emptyP);
+                    return;
+                }
+
+                snapshot.docs.forEach(docSnap => {
+                    const msg = docSnap.data();
+                    const card = document.createElement('div');
+                    card.className = 'p-4 rounded-2xl bg-[#F4EFE6] border border-[#D6CBBB] space-y-1.5';
+
+                    const top = document.createElement('div');
+                    top.className = 'flex flex-wrap items-center justify-between gap-2';
+                    const sender = document.createElement('strong');
+                    sender.className = 'font-cinzel text-stone-900';
+                    sender.textContent = msg.name || 'Expéditeur';
+                    const contactInfo = document.createElement('span');
+                    contactInfo.className = 'text-[#D45B00] font-semibold';
+                    contactInfo.textContent = msg.info || '';
+                    top.append(sender, contactInfo);
+
+                    const subj = document.createElement('div');
+                    subj.className = 'font-bold text-stone-800';
+                    subj.textContent = 'Objet : ' + (msg.subject || '');
+
+                    const body = document.createElement('p');
+                    body.className = 'text-stone-600 leading-relaxed pt-1';
+                    body.textContent = msg.message || '';
+
+                    card.append(top, subj, body);
+                    listEl.appendChild(card);
+                });
+            }, (err) => {
+                console.error('Erreur chargement messages contact :', err);
+            });
+        }
+
+        async function handleModerateForumPost(postId, action) {
+            if (!functions || !isVerifiedAdmin) return;
+            try {
+                const moderateFn = httpsCallable(functions, 'moderateForumPost');
+                await moderateFn({ postId, action });
+                const labels = {
+                    approve: 'Contribution approuvée et publiée sur le forum.',
+                    reject: 'Contribution refusée.',
+                    delete: 'Sujet retiré du forum.'
+                };
+                window.showToast(labels[action] || 'Modération effectuée.', 'success');
+            } catch (err) {
+                console.error('Erreur modération forum :', err);
+                window.showToast(err?.message || 'Erreur lors de la modération.', 'error');
+            }
+        }
+
+        window.startEditNewsItem = function (item) {
+            window.openNewsAdminModal();
+            window.switchAdminTab('news');
+
+            document.getElementById('news-edit-id').value = item.id || '';
+            document.getElementById('news-type').value = item.type === 'video' ? 'video' : 'article';
+            window.toggleVideoInputField();
+            document.getElementById('news-badge').value = item.badge || '';
+            document.getElementById('news-location').value = item.location || '';
+            document.getElementById('news-title').value = item.title || '';
+            document.getElementById('news-image-url').value = item.imageUrl || '';
+            document.getElementById('news-video-url').value = item.videoUrl || '';
+            document.getElementById('news-desc').value = item.description || '';
+
+            document.getElementById('news-edit-banner').classList.remove('hidden');
+            document.getElementById('news-publish-btn').innerHTML = 'Enregistrer les Modifications <i class="fa-solid fa-check ml-1.5"></i>';
+        };
+
+        window.cancelEditNewsItem = function () {
+            document.getElementById('admin-news-form').reset();
+            document.getElementById('news-edit-id').value = '';
+            document.getElementById('news-edit-banner').classList.add('hidden');
+            document.getElementById('news-publish-btn').innerHTML = 'Publier sur Firestore <i class="fa-solid fa-cloud-arrow-up ml-1.5"></i>';
+            window.toggleVideoInputField();
+        };
+
+        async function handleDeleteNewsItem(docId) {
+            if (!functions || !isVerifiedAdmin) return;
+            try {
+                const deleteNewsFn = httpsCallable(functions, 'deleteNewsItem');
+                await deleteNewsFn({ docId });
+                window.showToast('La publication a été supprimée.', 'info');
+            } catch (err) {
+                console.error('Erreur suppression actualité :', err);
+                window.showToast(err?.message || 'Impossible de supprimer cette publication.', 'error');
+            }
+        }
+
+        window.openNewsAdminModal = function () {
+            const modal = document.getElementById('news-admin-modal');
+            const unconf = document.getElementById('admin-unconfigured-panel');
+            const loginForm = document.getElementById('admin-login-form');
+            const publishSection = document.getElementById('admin-publish-section');
+
+            window.lastFocusedElement = document.activeElement;
+
+            if (!isFirebaseConfigured) {
+                unconf.classList.remove('hidden');
+                loginForm.classList.add('hidden');
+                publishSection.classList.add('hidden');
+            } else if (isVerifiedAdmin) {
+                unconf.classList.add('hidden');
+                loginForm.classList.add('hidden');
+                publishSection.classList.remove('hidden');
+            } else {
+                unconf.classList.add('hidden');
+                loginForm.classList.remove('hidden');
+                publishSection.classList.add('hidden');
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        };
+
+        window.closeNewsAdminModal = function (event, forceClose = false) {
+            const modal = document.getElementById('news-admin-modal');
+            if (!modal) return;
+            if (forceClose || event.target === modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        };
+
+        window.switchAdminTab = function (tabName) {
+            const tabs = ['news', 'forum', 'contacts'];
+            tabs.forEach(t => {
+                const panel = document.getElementById('admin-tab-' + t);
+                const btn = document.getElementById('admin-tab-btn-' + t);
+                if (!panel || !btn) return;
+                if (t === tabName) {
+                    panel.classList.remove('hidden');
+                    btn.className = 'px-4 py-2 rounded-full copper-btn-bg text-white shadow-sm';
+                } else {
+                    panel.classList.add('hidden');
+                    btn.className = 'px-4 py-2 rounded-full bg-[#F4EFE6] text-stone-700 hover:bg-[#EAE2D3]';
+                }
+            });
+        };
+
+        window.toggleVideoInputField = function () {
+            const typeSelect = document.getElementById('news-type');
+            const videoGroup = document.getElementById('news-video-url-group');
+            const videoInput = document.getElementById('news-video-url');
+            if (!typeSelect || !videoGroup || !videoInput) return;
+
+            if (typeSelect.value === 'video') {
+                videoGroup.classList.remove('hidden');
+                videoInput.required = true;
+            } else {
+                videoGroup.classList.add('hidden');
+                videoInput.required = false;
+                videoInput.value = '';
+            }
+        };
+
+        window.handleAdminLogin = async function (e) {
+            e.preventDefault();
+            if (!auth) {
+                window.showToast('Firebase Authentication non initialisé.', 'error');
+                return;
+            }
+
+            const email = document.getElementById('admin-email').value.trim();
+            const password = document.getElementById('admin-password').value;
+            const loginBtn = document.getElementById('admin-login-btn');
+
+            loginBtn.disabled = true;
+            try {
+                const cred = await signInWithEmailAndPassword(auth, email, password);
+                const tokenResult = await cred.user.getIdTokenResult(true);
+                if (tokenResult.claims && tokenResult.claims.admin === true) {
+                    window.showToast('Authentification administrateur réussie.', 'success');
+                } else {
+                    await signOut(auth);
+                    window.showToast('Accès refusé : ce compte ne dispose pas des privilèges administrateur.', 'error');
+                }
+            } catch (err) {
+                console.error('Erreur connexion admin :', err);
+                window.showToast('Identifiants invalides ou accès refusé.', 'error');
+            } finally {
+                loginBtn.disabled = false;
+            }
+        };
+
+        window.handleAdminLogout = async function () {
+            if (!auth) return;
+            await signOut(auth);
+            window.cancelEditNewsItem();
+            window.closeNewsAdminModal(null, true);
+            window.showToast('Session administrateur fermée.', 'info');
+        };
+
+        window.handleSaveNewsItem = async function (e) {
+            e.preventDefault();
+            if (!functions || !isVerifiedAdmin) {
+                window.showToast('Action réservée aux administrateurs authentifiés.', 'error');
+                return;
+            }
+
+            const editId = document.getElementById('news-edit-id').value.trim();
+            const type = document.getElementById('news-type').value;
+            const badge = STAB_SECURITY.sanitizeText(document.getElementById('news-badge').value, 40);
+            const location = STAB_SECURITY.sanitizeText(document.getElementById('news-location').value, 80);
+            const title = STAB_SECURITY.sanitizeText(document.getElementById('news-title').value, 140);
+            const imageUrl = document.getElementById('news-image-url').value.trim();
+            const videoUrl = document.getElementById('news-video-url').value.trim();
+            const description = STAB_SECURITY.sanitizeText(document.getElementById('news-desc').value, 1000);
+
+            if (!STAB_SECURITY.isValidHttpsUrl(imageUrl)) {
+                window.showToast('L\'URL de l\'image doit impérativement commencer par https://', 'error');
+                return;
+            }
+
+            if (type === 'video') {
+                const videoCheck = STAB_SECURITY.parseVideoSource(videoUrl);
+                if (!videoCheck.valid) {
+                    window.showToast(videoCheck.reason, 'error');
+                    return;
+                }
+            }
+
+            const publishBtn = document.getElementById('news-publish-btn');
+            publishBtn.disabled = true;
+
+            try {
+                if (editId) {
+                    const updateNewsFn = httpsCallable(functions, 'updateNewsItem');
+                    await updateNewsFn({
+                        docId: editId,
+                        type,
+                        badge,
+                        location,
+                        title,
+                        imageUrl,
+                        videoUrl: type === 'video' ? videoUrl : '',
+                        description
+                    });
+                    window.showToast('Publication modifiée avec succès.', 'success');
+                } else {
+                    const publishNewsFn = httpsCallable(functions, 'publishNewsItem');
+                    await publishNewsFn({
+                        type,
+                        badge,
+                        location,
+                        title,
+                        imageUrl,
+                        videoUrl: type === 'video' ? videoUrl : '',
+                        description
+                    });
+                    window.showToast('Publication enregistrée sur Firestore avec succès.', 'success');
+                }
+                window.cancelEditNewsItem();
+                window.closeNewsAdminModal(null, true);
+            } catch (err) {
+                console.error('Erreur enregistrement actualité :', err);
+                window.showToast(err?.message || 'Erreur lors de la sauvegarde.', 'error');
+            } finally {
+                publishBtn.disabled = false;
+            }
+        };
+
+        window.handleForumPost = async function (e) {
+            e.preventDefault();
+
+            const hpVal = document.getElementById('forum-website-hp').value;
+            if (hpVal) return;
+
+            if (!functions) {
+                window.showToast('Service serveur non configuré pour le forum.', 'error');
+                return;
+            }
+
+            const author = STAB_SECURITY.sanitizeText(document.getElementById('forum-author').value, 80);
+            const category = STAB_SECURITY.sanitizeText(document.getElementById('forum-category').value, 60);
+            const title = STAB_SECURITY.sanitizeText(document.getElementById('forum-title').value, 140);
+            const body = STAB_SECURITY.sanitizeText(document.getElementById('forum-body').value, 1200);
+
+            if (author.length < 2 || title.length < 5 || body.length < 10) {
+                window.showToast('Veuillez remplir tous les champs avec suffisamment de détails.', 'error');
+                return;
+            }
+
+            if (STAB_SECURITY.FORBIDDEN_WORDS_PATTERN.test(title + ' ' + body)) {
+                window.showToast('Contenu non autorisé détecté.', 'error');
+                return;
+            }
+
+            const submitBtn = document.getElementById('forum-submit-btn');
+            submitBtn.disabled = true;
+
+            try {
+                const submitForumFn = httpsCallable(functions, 'submitForumPost');
+                await submitForumFn({ author, category, title, body });
+                e.target.reset();
+                window.showToast('Votre contribution a été transmise à la modération de la Direction.', 'success');
+            } catch (err) {
+                console.error('Erreur soumission forum :', err);
+                window.showToast(err?.message || 'Impossible de soumettre votre message pour le moment.', 'error');
+            } finally {
+                submitBtn.disabled = false;
+            }
+        };
+
+        function clearContactFieldErrors() {
+            const fields = [
+                { inputId: 'contact-name', errorId: 'contact-name-error' },
+                { inputId: 'contact-info', errorId: 'contact-info-error' },
+                { inputId: 'contact-subject', errorId: 'contact-subject-error' },
+                { inputId: 'contact-message', errorId: 'contact-message-error' }
+            ];
+            fields.forEach(({ inputId, errorId }) => {
+                const inputEl = document.getElementById(inputId);
+                const errEl = document.getElementById(errorId);
+                if (inputEl) {
+                    inputEl.removeAttribute('aria-invalid');
+                    inputEl.classList.remove('border-red-600');
+                }
+                if (errEl) {
+                    errEl.textContent = '';
+                    errEl.classList.add('hidden');
+                }
+            });
+        }
+
+        function setContactFieldError(inputId, errorId, message) {
+            const inputEl = document.getElementById(inputId);
+            const errEl = document.getElementById(errorId);
+            if (inputEl) {
+                inputEl.setAttribute('aria-invalid', 'true');
+                inputEl.classList.add('border-red-600');
+            }
+            if (errEl) {
+                errEl.textContent = message;
+                errEl.classList.remove('hidden');
+            }
+        }
+
+        function showContactFeedback(type, htmlOrText, fallbackMailtoHref = '') {
+            const box = document.getElementById('contact-feedback-box');
+            if (!box) return;
+
+            box.hidden = false;
+            box.classList.remove(
+                'hidden',
+                'bg-[#EFF6F2]', 'border-[#184E32]/30', 'text-[#184E32]',
+                'bg-red-50', 'border-red-300', 'text-red-900',
+                'bg-[#FFF3E8]', 'border-[#F36F00]/40', 'text-[#D45B00]'
+            );
+            box.replaceChildren();
+
+            const icon = document.createElement('i');
+            icon.setAttribute('aria-hidden', 'true');
+
+            if (type === 'success') {
+                box.classList.add('bg-[#EFF6F2]', 'border-[#184E32]/30', 'text-[#184E32]');
+                icon.className = 'fa-solid fa-circle-check mr-2 text-[#184E32]';
+            } else if (type === 'warning') {
+                box.classList.add('bg-[#FFF3E8]', 'border-[#F36F00]/40', 'text-[#D45B00]');
+                icon.className = 'fa-solid fa-circle-info mr-2 text-[#F36F00]';
+            } else {
+                box.classList.add('bg-red-50', 'border-red-300', 'text-red-900');
+                icon.className = 'fa-solid fa-triangle-exclamation mr-2 text-red-700';
+            }
+
+            box.appendChild(icon);
+            box.appendChild(document.createTextNode(htmlOrText));
+
+            if (fallbackMailtoHref) {
+                const actionWrap = document.createElement('div');
+                actionWrap.className = 'mt-3';
+                const mailLink = document.createElement('a');
+                mailLink.href = fallbackMailtoHref;
+                mailLink.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#184E32] text-white font-cinzel font-bold text-[11px] uppercase tracking-wider shadow hover:opacity-95 transition';
+                mailLink.innerHTML = '<i class="fa-solid fa-envelope" aria-hidden="true"></i> <span>Finaliser l\'envoi vers etabfs@yahoo.fr</span>';
+                actionWrap.appendChild(mailLink);
+                box.appendChild(actionWrap);
+            }
+        }
+
+        function buildContactMailtoUrl({ name, info, subject, message }) {
+            const mailSubject = `[Site Web S.T.A.B. SARL] ${subject}`;
+            const mailBody = [
+                'Bonjour la Direction de S.T.A.B. SARL,',
+                '',
+                `Nom / Société : ${name}`,
+                `Téléphone ou Email : ${info}`,
+                `Objet : ${subject}`,
+                '',
+                'Message :',
+                message,
+                '',
+                '---',
+                'Envoyé depuis le portail officiel S.T.A.B. SARL'
+            ].join('\n');
+            return `mailto:etabfs@yahoo.fr?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+        }
+
+        window.handleInstitutionalContact = async function (e) {
+            e.preventDefault();
+            clearContactFieldErrors();
+
+            const hpVal = document.getElementById('contact-company-hp').value;
+            if (hpVal) return;
+
+            const name = STAB_SECURITY.sanitizeText(document.getElementById('contact-name').value, 100);
+            const info = STAB_SECURITY.sanitizeText(document.getElementById('contact-info').value, 120);
+            const subject = STAB_SECURITY.sanitizeText(document.getElementById('contact-subject').value, 150);
+            const message = STAB_SECURITY.sanitizeText(document.getElementById('contact-message').value, 2000);
+
+            let firstInvalidId = null;
+
+            if (name.length < 2) {
+                setContactFieldError('contact-name', 'contact-name-error', 'Veuillez indiquer votre nom complet ou le nom de votre société (minimum 2 caractères).');
+                firstInvalidId = firstInvalidId || 'contact-name';
+            }
+            if (info.length < 5) {
+                setContactFieldError('contact-info', 'contact-info-error', 'Veuillez saisir un numéro de téléphone ou une adresse email valide.');
+                firstInvalidId = firstInvalidId || 'contact-info';
+            }
+            if (subject.length < 3) {
+                setContactFieldError('contact-subject', 'contact-subject-error', 'Veuillez préciser l\'objet de votre demande (minimum 3 caractères).');
+                firstInvalidId = firstInvalidId || 'contact-subject';
+            }
+            if (message.length < 10) {
+                setContactFieldError('contact-message', 'contact-message-error', 'Veuillez détailler votre message (minimum 10 caractères).');
+                firstInvalidId = firstInvalidId || 'contact-message';
+            }
+
+            if (firstInvalidId) {
+                showContactFeedback('error', 'Certains champs obligatoires sont incomplets. Veuillez vérifier les indications ci-dessous.');
+                document.getElementById(firstInvalidId)?.focus();
+                return;
+            }
+
+            if (STAB_SECURITY.FORBIDDEN_WORDS_PATTERN.test(subject + ' ' + message)) {
+                showContactFeedback('error', 'Contenu non autorisé détecté dans le message.');
+                window.showToast('Contenu non autorisé détecté.', 'error');
+                return;
+            }
+
+            const mailtoFallback = buildContactMailtoUrl({ name, info, subject, message });
+
+            if (!functions) {
+                showContactFeedback(
+                    'warning',
+                    'Le serveur d\'envoi automatique n\'est pas encore connecté. Cliquez sur le bouton ci-dessous pour transmettre immédiatement votre message via votre messagerie à etabfs@yahoo.fr :',
+                    mailtoFallback
+                );
+                window.showToast('Ouverture de la messagerie directe vers etabfs@yahoo.fr...', 'info');
+                return;
+            }
+
+            const submitBtn = document.getElementById('contact-submit-btn');
+            const submitLabel = document.getElementById('contact-submit-label');
+            const submitIcon = document.getElementById('contact-submit-icon');
+
+            submitBtn.disabled = true;
+            if (submitLabel) submitLabel.textContent = 'Envoi en cours...';
+            if (submitIcon) submitIcon.className = 'fa-solid fa-spinner fa-spin';
+
+            try {
+                const submitContactFn = httpsCallable(functions, 'submitContactMessage');
+                const response = await submitContactFn({ name, info, subject, message });
+                const emailDelivered = response?.data?.emailDelivered;
+
+                e.target.reset();
+                clearContactFieldErrors();
+
+                if (emailDelivered === false) {
+                    showContactFeedback(
+                        'warning',
+                        'Votre message a bien été enregistré par la Direction S.T.A.B. SARL. Vous pouvez également envoyer une copie directe par email à etabfs@yahoo.fr :',
+                        mailtoFallback
+                    );
+                } else {
+                    showContactFeedback(
+                        'success',
+                        'Votre message a bien été enregistré et transmis par email à la Direction de S.T.A.B. SARL (etabfs@yahoo.fr). Nous vous répondrons dans les meilleurs délais.'
+                    );
+                }
+                window.showToast('Message envoyé à la Direction S.T.A.B. SARL (etabfs@yahoo.fr).', 'success');
+            } catch (err) {
+                console.error('Erreur envoi message contact :', err);
+                showContactFeedback(
+                    'warning',
+                    'L\'envoi automatique a rencontré une interruption temporaire. Cliquez sur le bouton ci-dessous pour envoyer directement votre message à etabfs@yahoo.fr :',
+                    mailtoFallback
+                );
+                window.showToast('Utilisez le lien direct vers etabfs@yahoo.fr affiché dans le formulaire.', 'error');
+            } finally {
+                submitBtn.disabled = false;
+                if (submitLabel) submitLabel.textContent = 'Envoyer le Message';
+                if (submitIcon) submitIcon.className = 'fa-solid fa-paper-plane';
+            }
+        };
+
+        if (isFirebaseConfigured) {
+            try {
+                app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+                functions = getFunctions(app, firebaseConfig.functionsRegion || 'europe-west1');
+
+                setBackendAlertVisibility(false);
+
+                onAuthStateChanged(auth, async (user) => {
+                    const badge = document.getElementById('admin-session-badge');
+                    const emailSpan = document.getElementById('admin-session-email');
+
+                    if (user) {
+                        const tokenResult = await user.getIdTokenResult();
+                        isVerifiedAdmin = Boolean(tokenResult.claims && tokenResult.claims.admin === true);
+                    } else {
+                        isVerifiedAdmin = false;
+                    }
+
+                    if (isVerifiedAdmin && user) {
+                        if (badge) badge.classList.remove('hidden');
+                        if (emailSpan) emailSpan.textContent = user.email || 'Admin';
+                        subscribeToAdminModeration();
+                    } else {
+                        if (badge) badge.classList.add('hidden');
+                        if (unsubAdminPendingForum) { unsubAdminPendingForum(); unsubAdminPendingForum = null; }
+                        if (unsubAdminContacts) { unsubAdminContacts(); unsubAdminContacts = null; }
+                    }
+
+                    refreshDynamicNewsGrids();
+                });
+
+                subscribeToPublicData();
+            } catch (initErr) {
+                console.error('Erreur initialisation Firebase :', initErr);
+                setBackendAlertVisibility(true);
+            }
+        } else {
+            setBackendAlertVisibility(true);
+        }
     </script>
 </body>
 </html>
